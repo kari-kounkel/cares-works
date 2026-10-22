@@ -1,0 +1,10 @@
+{
+  "tests": [
+    "Kari navigation permission verified with no bank writes",
+    "Actual Betty role can access bank connection; unverified session requires MFA before Plaid request",
+    "Betty navigation permission verified with no bank writes",
+    "Dave navigation permission verified with no bank writes"
+  ],
+  "liveBankConnection": false,
+  "at": "2026-10-22T20:35:55.845Z"
+}

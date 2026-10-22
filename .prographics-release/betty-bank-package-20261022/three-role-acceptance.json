@@ -1,0 +1,85 @@
+{
+  "base": "https://tools.caresmn.com",
+  "results": [
+    {
+      "role": "Kari",
+      "navigation": [
+        "Orders",
+        "Invoices",
+        "Customers / Vendors",
+        "Sales tax",
+        "Notebook",
+        "Bills",
+        "Reports",
+        "Documents",
+        "Admin"
+      ],
+      "exports": [
+        "Trial Balance",
+        "Profit & Loss",
+        "Balance Sheet",
+        "General Ledger"
+      ],
+      "reportRoleRestricted": true,
+      "notebookAndStatements": true,
+      "newOrderCancellation": true,
+      "invoiceAndPackingPdf": true,
+      "productionBusinessWrites": 0,
+      "bankPollPerformed": false
+    },
+    {
+      "role": "Betty",
+      "navigation": [
+        "Orders",
+        "Invoices",
+        "Customers / Vendors",
+        "Sales tax",
+        "Notebook",
+        "Bills",
+        "Reports",
+        "Documents",
+        "Admin"
+      ],
+      "exports": [
+        "Trial Balance",
+        "Profit & Loss",
+        "Balance Sheet",
+        "General Ledger"
+      ],
+      "reportRoleRestricted": true,
+      "notebookAndStatements": true,
+      "newOrderCancellation": true,
+      "invoiceAndPackingPdf": true,
+      "productionBusinessWrites": 0,
+      "bankPollPerformed": false
+    },
+    {
+      "role": "Dave",
+      "navigation": [
+        "Orders",
+        "Invoices",
+        "Customers / Vendors",
+        "Sales tax",
+        "Notebook",
+        "Bills",
+        "Reports",
+        "Documents",
+        "Admin"
+      ],
+      "exports": [
+        "Trial Balance",
+        "Profit & Loss",
+        "Balance Sheet",
+        "General Ledger"
+      ],
+      "reportRoleRestricted": true,
+      "notebookAndStatements": true,
+      "newOrderCancellation": true,
+      "invoiceAndPackingPdf": true,
+      "productionBusinessWrites": 0,
+      "bankPollPerformed": false
+    }
+  ],
+  "productionBusinessWrites": 0,
+  "liveProviderAcceptance": false
+}

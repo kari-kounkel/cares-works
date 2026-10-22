@@ -1,0 +1,13 @@
+{
+  "baseDeployment": "dpl_FjduJ44oQjydBx5XqPM33RyYXKs1",
+  "candidateDeployment": "dpl_73R4Wz5hZtKCNNr25LcwCTZUmna1",
+  "source": "guarded-230e0024-afc0-41b4-8927-4603b6db3020",
+  "runtimeChanged": [
+    "src/pages/LedgerWorkspace.jsx"
+  ],
+  "sqlChanges": false,
+  "roleGrants": false,
+  "productionBankConnectionTest": false,
+  "bankImportsBlocked": true,
+  "priorHarnessFailure": "Exact journal-count expectation 271 stale; read-only verification found 273; exact gate updated to 273, not relaxed."
+}

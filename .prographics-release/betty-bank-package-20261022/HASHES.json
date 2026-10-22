@@ -1,0 +1,12 @@
+{
+  ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
+  "ACCEPTANCE.md": "c06f3a1581297cb67b22ce72e09b70ca889e91812ee8cdeba915a5af7dbdeb93",
+  "betty-bank-acceptance.json": "0736ea7c8848900ebfd97c310441f79245038643418c2a64bf077c4e5d8151a0",
+  "RELEASE.json": "e4fdae63543cfc0b0ce5e6dcf0a952863e3c672006c9791b783bd65e907ca969",
+  "SCOPE.json": "508e0f2ae04b82578019b58d75110164533e4f209485c1c7cd3d756ab5aff523",
+  "src/pages/LedgerWorkspace.jsx": "2d37f1a5e0cf9d6604fab4ddf646cdf0f8bb8017a9ddf4d7d99102250901f0c0",
+  "test/betty-bank-gate.mjs": "0f87c6ad144c7ab497e9bcd208680939dbe93ec01bde22b9669802e41caf5d11",
+  "test/combined.mjs": "1b72dbb5d083fd421e03d24cdeb443f924764170f02a4ff1447a00ef34956ebb",
+  "test/preserved-role-gate.mjs": "2c3c52f24bfe3e019720c79cea99aa79f8f493b493b027309edc6ad48db519a8",
+  "three-role-acceptance.json": "ca7afd03f4b87fb5eca30806d1b2e64f5be2acf94c6fc38425af69730954db6d"
+}
