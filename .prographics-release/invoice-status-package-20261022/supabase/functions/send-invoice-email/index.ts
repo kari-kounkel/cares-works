@@ -97,7 +97,7 @@ Deno.serve(async (req) => {
         return ack.data;
       };
     }
-    const base = (origin || Deno.env.get("APP_URL") || "").replace(/\/$/, "");
+    const base = isPG ? "https://tools.caresmn.com" : (origin || Deno.env.get("APP_URL") || "").replace(/\/$/, "");
     const link = base + "/i/" + inv.public_token;
 
     const num = inv.invoice_number ? " No. " + inv.invoice_number : "";

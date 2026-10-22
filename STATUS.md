@@ -1,3 +1,23 @@
+## ProGraphics retained email-review link — October 22, 2026 — LIVE VERIFIED
+
+**What / where:** Existing ProGraphics application; app deployment dpl_FjduJ44oQjydBx5XqPM33RyYXKs1 unchanged, send-invoice-email v14.
+
+**Built / decisions:** Original human-review invoice was mistakenly deleted during cleanup; prior email link invalid. ProGraphics-only emails now force the live tools.caresmn.com origin. Retained replacement is explicitly marked NO CHARGE, zero-dollar, UUID c7ca6059-c6d6-48de-87f6-31d62056fa48. No payment, SQL migration, app redesign or accounting posting. Human-review email fixtures must not be deleted automatically. Other organizations preserve original origin behavior.
+
+**Verified / stopped:** Provider accepted To/BCC kari@karikounkel.com, receipt 062dc49b-a3d9-4b7a-b797-571a3c01213b. Same-key replay no second email. Live public link verified without login or protection bypass; initial GET unchanged status, explicit click VIEWED, PDF and fresh-session reopening pass. Record retained. Local email boundary regression passes. Own auth session revoked.
+
+**Pending / key files:** Kari human review remains open. Existing bank/provider incident and controller exceptions below remain disclosed. Evidence .prographics-release/invoice-status-20261022/retained-email-review/acceptance.json; packaged EMAIL-LINK-CORRECTION.json. Recovery v13 source in ignored working package. No changes to user roles or other apps.
+
+## FlowSuite KARI Ask Kari sidebar — October 22, 2026 — PRIVATE PREVIEW VERIFIED
+
+**What / where:** Existing isolated FlowSuite KARI, preview dpl_u3V8dYuoK6FRF4eHbeKWBp15UBj3, host flowsuite-kari-bfj2ustk9-kari-kounkels-projects.vercel.app. Protected link in ignored flowsuite-kari/private/hosted/deployment.json. Kari clarified twice that she wants a left-navigation button opening the existing https://chat.karikounkel.com/admin portal directly, not a compact management popup or another inbox. That exact navigation change is deployed.
+
+**Built / verified:** One persistent Ask Kari sidebar link, new tab with noopener/noreferrer, present on all nine existing pages and iPad-sized navigation. Actual hosted owner login, all-page link checks, central portal opening and desktop/iPad screenshots passed with zero browser errors. Initial test selector missed the Decisions count suffix; corrected to actual sidebar hrefs and final check passed. No new messaging backend/storage, chat replies, notifications, central portal changes, client app source, database schema or production release. Existing central sign-in remains intact; cross-domain automatic sign-in is not implemented or claimed. Evidence: flowsuite-kari/private/hosted/ask-kari-sidebar-checks.json and screenshots.
+
+**Broader request / pending:** Attached brief requested discovery templates, secure client links, combined Proposal & Service Agreement, signing, onboarding and engagement lifecycle. Only architecture inspection plus this user-clarified navigation change completed in this checkpoint; no broader workflow completion claimed. Central chat project rhbmuxvbmmlbkjegwtgr was inspected read-only: existing anonymous conversation/message policies are broadly permissive and support-files is public. Nonprofit compact popup uses its own storage rather than the central inbox; its backend was not copied. Central privacy hardening requires compatibility testing and is not resolved by a navigation link. No central policies, services, messages, screenshots or notifications changed. Empty engagement migration removed before use; no migration installed.
+
+**Preservation / key files:** flowsuite-kari/src/main.jsx sidebar; README.md; tools/save-hosted-revision.mjs guard now compares the isolated index against its KARI parent rather than unrelated current main. Shared checkout/index and unrelated October 22 production changes preserved. KARI owner authentication, projects, assignments, history and sync source code retained. All client operational/financial acceptance remains governed by entries below.
+
 ## ProGraphics invoice workflow — October 22, 2026 — LIVE ACCEPTED; AUDIT EXCEPTION
 
 **What / where:** https://tools.caresmn.com/prographics, deployment `dpl_FjduJ44oQjydBx5XqPM33RyYXKs1`, exact source `.prographics-release/guarded-6383746e-cb23-4bb3-861c-39772d14c6c0`. Source/tests/report/recovery package `.prographics-release/invoice-status-package-20261022`. Previous app rollback `dpl_CMLTYb519vhFEmbnP8GCwrJBnBam`, source `.prographics-release/guarded-1feeef53-2c3a-4eb9-a7c9-c747e77b1430`.

@@ -1,0 +1,20 @@
+{
+  "at": "2026-10-22T15:54:49.962Z",
+  "retained": true,
+  "total_cents": 0,
+  "tests": [
+    "Replacement email accepted by actual provider for Kari only",
+    "Same send request returns original receipt without a duplicate email",
+    "Live public URL works anonymously; initial opening does not mark VIEWED",
+    "Explicit View Invoice records VIEWED; print/PDF output renders",
+    "Link remains available in a new anonymous session after reopening",
+    "Review invoice retained at zero dollars with no payment; no cleanup deletion"
+  ],
+  "deployment": "dpl_FjduJ44oQjydBx5XqPM33RyYXKs1",
+  "edgeVersion": 14,
+  "id": "c7ca6059-c6d6-48de-87f6-31d62056fa48",
+  "invoice_number": "8753",
+  "publicUrl": "https://tools.caresmn.com/i/a8df12aa-0b50-405a-8313-a4814bddb00f",
+  "providerReceipt": "062dc49b-a3d9-4b7a-b797-571a3c01213b",
+  "status": "PASS"
+}

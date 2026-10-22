@@ -82,3 +82,13 @@ Controller review remains for the seven newly ingested bank rows, three provider
 Application rollback baseline is `dpl_CMLTYb519vhFEmbnP8GCwrJBnBam`, exact source `.prographics-release/guarded-1feeef53-2c3a-4eb9-a7c9-c747e77b1430`, through the canonical guarded process with current unrelated files preserved. Keep additive backend evidence and all later business records. Empty-only SQL rollback was tested against all 45 original table hashes and refuses populated invoice evidence; it is not a safe automatic production reversal after use. Financial revisions require explicit compensating corrections, never journal deletion or a stale database restore. Private recovery evidence lives in `.prographics-release/invoice-status-20261022/current-clone` and related audit files.
 
 Command Board remains unchanged because automatic review previously rejected that separate write; no indirect retry occurred.
+
+
+## October 22 email-link correction — LIVE VERIFIED
+The original delivered review invoice was deleted by test cleanup, invalidating Kari's received link. That end-to-end human-review acceptance was therefore incomplete despite the earlier provider/browser test. Original evidence is retained.
+
+send-invoice-email v14 now forces https://tools.caresmn.com for ProGraphics only. Other organizations retain prior origin handling, JWT verification, provider receipts and duplicate-send protection. Recovery: saved v13 function source; no SQL or app publication needed. App deployment remains dpl_FjduJ44oQjydBx5XqPM33RyYXKs1.
+
+Replacement is retained invoice UUID c7ca6059-c6d6-48de-87f6-31d62056fa48, display number 8753, zero dollars and no payment, explicitly labeled CONTROLLED REVIEW TEST - Kari - NO CHARGE. It remains available for Kari's email review. It is a newly allocated test record, not restoration or alteration of historical invoice 8753. New receipt 062dc49b-a3d9-4b7a-b797-571a3c01213b; To/BCC Kari only. Sent with an intentionally nonproduction origin to verify the server clamp.
+
+PASS: provider acceptance, idempotent replay, fresh anonymous live-domain opening with no protection bypass, no VIEWED on initial GET, explicit click records VIEWED, PDF generation, reopening in another anonymous session, persisted retained zero-dollar record. Email harness no longer deletes human-review fixtures and uses zero-dollar lines. Isolated provider regression includes canonical-domain enforcement and unchanged non-ProGraphics origin behavior. Existing bank-sync audit exception remains unchanged; no bank import or financial test transaction in this correction.
