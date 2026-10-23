@@ -1,0 +1,11 @@
+{
+  "deployment": "dpl_EA3FiZtwubat7QFfSXEZLGTpMm3j",
+  "acceptedAt": "2026-10-23T11:56:46.532Z",
+  "base": "https://tools.caresmn.com",
+  "sourceDigest": "cfae39b7d89e08071e9aff765dbecf153e1115a14b7b007e2f58c90341e8e03e",
+  "configDigest": "a68aa89e67892dd362c8890e744e1152c1574c676362483173564e7a6cfb7164",
+  "linkedSourceCount": 169,
+  "julyLinkedSources": 62,
+  "remainingWork": 95,
+  "sessionsRevoked": true
+}

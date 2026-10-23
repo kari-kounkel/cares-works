@@ -1,0 +1,16 @@
+{
+  "tests": [
+    "Last-record drift aborts entire 169-link batch atomically with zero partial confirmations",
+    "169 links appended; every protected source/financial/role/reconciliation table hash unchanged",
+    "Repeated confirmation is idempotent",
+    "Dave reads links and cannot repost, rematch or dismiss linked sources",
+    "Betty reads links and cannot repost, rematch or dismiss linked sources",
+    "Kari reads links and cannot repost, rematch or dismiss linked sources",
+    "Anonymous access denied",
+    "Append-only revocation preserves original confirmations and every protected table",
+    "Function rollback/reapply and re-confirmation after revocation retain immutable audit and all source records",
+    "Exact guarded rollback file restores original functions and revokes links without changing any protected data"
+  ],
+  "protectedTables": 44,
+  "productionTransactions": 0
+}

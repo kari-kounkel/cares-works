@@ -1,3 +1,53 @@
+## Source-to-original bank links — October 23, 2026 — LIVE ACCEPTED
+
+**What / where:** tools.caresmn.com/prographics, dpl_EA3FiZtwubat7QFfSXEZLGTpMm3j. Exact source .prographics-release/guarded-cec58ee3-6c01-4c8e-923b-1dc8dfb7f992. Recovery app dpl_8fCQVvkhAq7SSzjan65sELSJ29ct. Migration 20261023114648_prographics_evidenced_bank_source_relationships.
+
+**Built / decisions:** 169 audit-backed source-original links, including all 62 July and 52 June copies. Original/source/corroborating snapshots retained. Three ambiguous Citi 8983 groups resolved against original statement PDFs, page 3: July Stouse 355.54, July interest 53.78 and August BCBSM 54.70. Earliest imported original canonical; later manual duplicate retained as evidence, never erased or financially corrected. Linked-source posting/matching/dismissal blocked. Register shows original/audit references without false clearing. No new engine, Lite activation, role grants, accounting entries, invoice posting, clearing or reconciliation.
+
+**Verified / stopped:** Ten isolated SQL tests cover atomic drift refusal, idempotency, actual roles/cross-book/anonymous boundaries, posting prevention, guarded rollback/reapply and immutable audit. Fresh and final production hashes of 44 protected tables match exactly; only 169 intended audit additions. Actual Betty live default: 95 remaining unlinked rows, 0 June/July copies; all 62 July sources retained in full Register. Existing toolbar, coding/refund/card controls, bank connect/MFA, bills/check grouping, AR/AP, invoices, reports, CSV/PDF and three-role/shared-app routes passed staged and live. No provider/financial writes in browser tests; own sessions revoked.
+
+**Acceptance detail:** First immediate live check hit transient /login JavaScript MIME mismatch at domain switch. Raw failure preserved; no blind republish, data replay or skipped gate. Complete fresh read-only suite and source/config digest verification passed on exact same deployment. Release phase production-accepted-after-revalidation.
+
+**Pending / key files:** 95 unlinked work rows are not certified bank-pending movements. Original legacy accounting/statement exceptions and prior bank-sync incident remain. Exact source/SQL/evidence/tests/recovery in .prographics-release/source-links-package-20261023; private PDFs/source snapshots stay ignored. Recovery appends revocations, never deletes history or restores old financial data, and refuses later function drift. Existing progress rule remains satisfied; prior Command Board write rejection not bypassed.
+
+## Hoglund Discovery — October 23, 2026 — STABLE SETUP ACCESS; SECTIONS & ASSIGNMENTS VERIFIED
+
+**Current state:** Existing KARI app and Discovery backend. Stable origin https://flowsuite-kari-preview.vercel.app ; deployment dpl_7HB2RTFfhKJA3RqMRsCZ1EnhV792. User explicitly rejected repeated new links, sign-in-code friction and full security before staff use. Existing Hoglund tab now uses a revocable setup-only bearer invitation without code/password; other KARI records remain protected. Setup invitation secret is ignored private state, not in reports/source. One-year setup validity; no messages sent.
+
+**Built:** Six plain-language groups with visible module-purpose descriptions. Existing fourteen definitions preserved. Five smaller subsections for current process, information/documents, problems/improvements, testing/decisions, priority/status. Whole-section or subsection assignments with responsible person/department, entity-scoped documents, copied links (90 days), coordinator roster and revocation. Contributor views omit unrelated questions, coordinator notes, staff plan and link roster. Atomic per-changed-answer merge prevents unrelated work overwrites; conflicting same-answer edits retain draft. Attributed document/history records and per-invitation local recovery. Same-tab invitation router corrected.
+
+**Verified:** 21 section/assignment API/browser checks and all 22 legacy Discovery checks pass on the exact final deployment. Stable address opens and refreshes without login; user's actual tab refreshed and verified to show organized sections. Independent scoped answers, cross-piece download denial, assignment revocation, concurrent merges, invalid-answer denial, iPad width and no browser runtime errors checked. Controlled records/documents/assignments removed. Existing real Hoglund answers remain unchanged.
+
+**Pending:** This is setup access, not individually authenticated staff rollout. Department membership, exception levels, email identities and legal entity boundaries remain unresolved. Additional entity assignment is blocked until separate entity answer records exist. A coordinator can now issue responsible-person links independently during setup. Physical iPad/Safari not tested. Existing unrelated database advisor warnings unchanged.
+
+**Publishing:** Stage using tools/deploy-hosted.mjs; after acceptance publish only to the same stable origin using tools/publish-stable-preview.mjs. Do not keep handing Kari changing deployment URLs. Current source: src/Discovery.jsx, src/FleetCatalog.jsx, src/main.jsx, src/fleet.css, existing field-discovery function and additive discovery migrations. No separate app, Fleet operational module rebuild or shared client production release.
+
+## Fleet visual identity — October 23, 2026
+
+Added prominent FlowSuite Fleet wordmark and three-ring vector emblem in bus yellow, orange, red and charcoal; Fleet-scoped sidebar identity. Hosted deployment dpl_EzJEi1o7qbXSjR7Dk6w1s8yF4Yz5. Desktop/mobile browser checks passed (logo loaded, zero runtime errors, no mobile overflow). Discovery data/access behavior unchanged. URL https://flowsuite-kari-cwuo6b5vm-kari-kounkels-projects.vercel.app/?discovery=2e65a311-ff68-4812-9262-caf845597e8e#Field%20Discovery . Source assets/flowsuite-fleet-emblem.svg, Discovery.jsx, fleet.css.
+
+## July Notebook investigation — October 23, 2026 — READ-ONLY CAUSE ESTABLISHED
+
+**What / where:** Existing ProGraphics source records, no application deployment or data writes. Evidence .prographics-release/july-investigation-20261023/JULY-NOTEBOOK-FINDINGS.md, summary.json and private complete source/candidate exports.
+
+**Findings:** All 62 July unmarked rows have same-account/date/direction/amount cleared counterpart(s); 60 have one candidate, two have two. Sixty were added by October 11 historical recovery (21:15:12–21:15:15 UTC); two existed beforehand. Before/after Oct11 snapshots prove provenance. All 814 after-recovery source IDs survive unchanged in cleared/reconciliation/match fields; original cleared state was not reversed by later releases. All 62 July rows have zero native journal links. The broad queue treats an unlinked import copy’s missing flag as an outstanding transaction.
+
+**Math / limits:** June 52/52, July 62/62, August 47/65 and September 8/31 have cleared same-key candidates; October 0/54. Total snapshot work 264 = 169 candidates + 95 without exact-date candidates. One legitimate additional October source row changed prior 263. Current 175 overlap groups include genuinely separate invoice 8732/8729 payments of $86; no blanket amount-based duplicate treatment. July interest $53.78 and Stouse $355.54 have two cleared originals each. Full row-to-candidate evidence retained.
+
+**Stopped / next:** Investigation complete without financial writes, bank requests, source hiding, clearing or reconciliation. Correct repair is supported source association to already-cleared original; unresolved multiple-original identities must remain explicit. No source associations committed in this read-only scope. User can inspect full July pairing table. Existing visibility release and prior bank-sync audit exception preserved below.
+
+## Hoglund Fleet Discovery — October 23, 2026 — OWNER VERIFIED; STAFF ACCESS PENDING
+
+Existing isolated KARI Field Discovery now has reusable Fleet / School Transportation, then Hoglund record 2e65a311-ff68-4812-9262-caf845597e8e. Fourteen areas recovered from May 11 Sightline Fleet architecture: thirteen named modules plus The Wall. No module rebuild or separate app. Fleet-only white/yellow/orange/red identity, versioned discovery catalog, direct record link, module/entity/purpose/uploader upload metadata and broader document formats.
+
+URL: https://flowsuite-kari-geun2b3ne-kari-kounkels-projects.vercel.app/?discovery=2e65a311-ff68-4812-9262-caf845597e8e#Field%20Discovery
+
+Verified: 18 Fleet hosted checks plus all 22 Discovery regression checks on dpl_Bq29Cs1EbaeEjMoA7f9fDKbuTiop, CSV browser/API originals persisted and downloaded byte-identically, iPad dimensions, access denials, unchanged RAV Motors data/version/branding; fixtures removed. Physical iPad untested.
+
+Access plan saved: departments with individual exceptions Joe, Adam, Crystal, Gordy. No staff grants. Fleet bearer sharing blocked server-side; legacy links unchanged. Pending departments/membership, email identities, exception levels, entity boundaries and staff sign-in/authorization implementation. Owner ready; staff NOT ready.
+
+Evidence/report: C:/Users/kari/Documents/Codex/2026-10-23/important-flowsuite-fleet-does-not-yet/outputs/Hoglund-Discovery-Report.md. Runtime source: flowsuite-kari/src/Discovery.jsx, discovery-templates.mjs, fleet.css; existing field-discovery function; file-classification migration. No shared production deployment or MARCO/RAV operational changes.
+
 ## Notebook visibility — October 23, 2026 — LIVE ACCEPTED; OLD IMPORT OVERLAPS OPEN
 
 **What / where:** tools.caresmn.com/prographics, dpl_8fCQVvkhAq7SSzjan65sELSJ29ct. Exact source .prographics-release/guarded-8fc0a427-39fc-44b8-b42a-bf4c21589c64; rollback app dpl_73R4Wz5hZtKCNNr25LcwCTZUmna1.

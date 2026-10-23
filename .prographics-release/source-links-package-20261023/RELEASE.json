@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "base": "dpl_8fCQVvkhAq7SSzjan65sELSJ29ct",
+  "scope": "shared",
+  "source": "C:\\dev\\cares-works\\.prographics-release\\guarded-cec58ee3-6c01-4c8e-923b-1dc8dfb7f992",
+  "phase": "production-accepted-after-revalidation",
+  "deployment": "dpl_EA3FiZtwubat7QFfSXEZLGTpMm3j",
+  "url": "cares-works-iocgsixt5-kari-kounkels-projects.vercel.app",
+  "initialLiveVerificationFailure": "Smoke failed: /login browser console error: Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"text/html\". Strict MIME type checking is enforced for module scripts per HTML spec.",
+  "acceptedAt": "2026-10-23T11:56:46.532Z",
+  "independentLiveAcceptance": "C:/dev/cares-works/.prographics-release/source-links-20261023/independent-live-acceptance",
+  "acceptanceNote": "First live /login request encountered a temporary mixed HTML/asset MIME response at alias switch. Current live asset HTTP checks and complete fresh shared/three-role/visibility/bank/source-link browser suites passed on the same deployment. No republish, data reapplication or skipped test.",
+  "sourceDigest": "cfae39b7d89e08071e9aff765dbecf153e1115a14b7b007e2f58c90341e8e03e"
+}

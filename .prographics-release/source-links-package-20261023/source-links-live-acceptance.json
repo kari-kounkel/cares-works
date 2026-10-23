@@ -1,0 +1,21 @@
+{
+  "base": "https://tools.caresmn.com",
+  "actualRole": "Betty",
+  "simulatedSourceLinks": false,
+  "results": [
+    {
+      "test": "Default Betty Notebook excludes all 169 verified copies and all June/July copies",
+      "workCount": 95
+    },
+    {
+      "test": "Persisted source links survive fresh page reload"
+    },
+    {
+      "test": "All 62 July source records retained and visibly linked in full Register",
+      "retainedJulySourceRecords": 62
+    },
+    {
+      "test": "Source records, amounts, clearing flags and original relationships read back unchanged; no business writes attempted"
+    }
+  ]
+}

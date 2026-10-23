@@ -1,0 +1,50 @@
+[
+  {
+    "source_id": "f22e1868-086f-4abb-8db5-0c98e68138e0",
+    "canonical_original_id": "fbff6ee7-acf0-48f1-8dbb-bd780668d382",
+    "other_preserved_original_ids": [
+      "e3780eed-4dda-448d-bece-2c49005e50ed"
+    ],
+    "statement_evidence": {
+      "document_id": "b7fa7265-170c-4db5-9144-b3ee2cd42396",
+      "page": 3,
+      "pdf_sha256": "226b996cff236ead4eaadcaa6ccea7001edc01ca4a04f5880672709b6bc896f2",
+      "verified_date": "2026-08-01",
+      "verified_amount_cents": 5470,
+      "occurrences": 1
+    },
+    "resolution": "Statement page 3 confirms one charge. Earliest August 8 imported original is canonical; August 11 manually added cleared duplicate is retained as corroborating original evidence. No originals, amounts, journals or clearing are changed."
+  },
+  {
+    "source_id": "3d304137-2915-4f8c-893c-ed9753ec5254",
+    "canonical_original_id": "4019a993-1b9b-49ed-b9f1-75e871790ac5",
+    "other_preserved_original_ids": [
+      "030f0861-5d00-4c7f-8fa9-02b97c18e26b"
+    ],
+    "statement_evidence": {
+      "document_id": "b2c237ac-0b5c-49a7-a832-5750314db299",
+      "page": 3,
+      "pdf_sha256": "14fe807f7c5461fd0af417a93cd933a16192619ed2774dc204bdfe581807c891",
+      "verified_date": "2026-07-16",
+      "verified_amount_cents": 5378,
+      "occurrences": 1
+    },
+    "resolution": "Statement page 3 confirms one charge. Earliest August 8 imported original is canonical; August 11 manually added cleared duplicate is retained as corroborating original evidence. No originals, amounts, journals or clearing are changed."
+  },
+  {
+    "source_id": "524f08ce-a78a-4ecd-be13-55cbae8bd8f7",
+    "canonical_original_id": "c11742a2-94ae-4f2d-9f88-52dce76ca5c5",
+    "other_preserved_original_ids": [
+      "febbdfbf-acc6-4c0a-a0fc-5799a529c52d"
+    ],
+    "statement_evidence": {
+      "document_id": "b2c237ac-0b5c-49a7-a832-5750314db299",
+      "page": 3,
+      "pdf_sha256": "14fe807f7c5461fd0af417a93cd933a16192619ed2774dc204bdfe581807c891",
+      "verified_date": "2026-07-13",
+      "verified_amount_cents": 35554,
+      "occurrences": 1
+    },
+    "resolution": "Statement page 3 confirms one charge. Earliest August 8 imported original is canonical; August 11 manually added cleared duplicate is retained as corroborating original evidence. No originals, amounts, journals or clearing are changed."
+  }
+]
