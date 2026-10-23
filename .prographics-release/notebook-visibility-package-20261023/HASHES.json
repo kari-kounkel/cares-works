@@ -1,0 +1,14 @@
+{
+  ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
+  "ACCEPTANCE.md": "59aa0b726037ca49ebccf014af47729e96fa4f97a577b73b30c00a9bb7b5b690",
+  "betty-bank-acceptance.json": "4876aeae9cfd5e3b1b16b3da7f6fe40cd65085056d1f7b8edbd913d52210faa3",
+  "notebook-visibility-acceptance.json": "b0a58962030e9b6d0d69cb3650257a62b5c6b1108ba1a5b17a447d751ae78f53",
+  "RELEASE.json": "317b346dc165ee07318873faacede5f10022d58337fc3451a754f2b6367545e5",
+  "src/lib/prographicsClassification.js": "f7ce83f9497f418bdfda85db3cd589f9e74097c1d153b91787697a1b34afe998",
+  "src/pages/LedgerWorkspace.jsx": "55e73b583b4c61ab9c403cedc2f5e94d0daeaa90ccb31fddf68931db26bf3780",
+  "test/bank-access.mjs": "0f87c6ad144c7ab497e9bcd208680939dbe93ec01bde22b9669802e41caf5d11",
+  "test/browser.mjs": "a1cf96b3845408fbcf113eb87ecde2585d1a43d94c0840c9cb0c0c1c0db33ec2",
+  "test/preserved-roles.mjs": "d01e8146ac3929faa5f67d5046c7e1d1ecd241e4453f83b17191a5d67a069657",
+  "test/unit.mjs": "273bcde72d7c33ebfd4a8e50be74f1709251b24a84dc77e5c072fe72996b539a",
+  "three-role-acceptance.json": "ca7afd03f4b87fb5eca30806d1b2e64f5be2acf94c6fc38425af69730954db6d"
+}

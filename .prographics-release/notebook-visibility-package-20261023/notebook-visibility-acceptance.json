@@ -1,0 +1,11 @@
+{
+  "tests": [
+    "Isolated successful Delete calls dismissal, not physical deletion; absent after reload and search",
+    "Dismissed source retained in explicit history",
+    "Explicit restoration returns item; no cleared status inferred"
+  ],
+  "providerCallsBlocked": true,
+  "databaseMutation": false,
+  "fixtureMode": "Browser-only visibility simulation against actual Betty session; genuine source and dismissal readback unchanged",
+  "actualSavedDismissals": 0
+}

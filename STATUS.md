@@ -1,3 +1,13 @@
+## Notebook visibility — October 23, 2026 — LIVE ACCEPTED; OLD IMPORT OVERLAPS OPEN
+
+**What / where:** tools.caresmn.com/prographics, dpl_8fCQVvkhAq7SSzjan65sELSJ29ct. Exact source .prographics-release/guarded-8fc0a427-39fc-44b8-b42a-bf4c21589c64; rollback app dpl_73R4Wz5hZtKCNNr25LcwCTZUmna1.
+
+**Built / decisions:** Default queues exclude saved dismissals and explicit provider-removed sources; search stays within selected scope. Eligible imported Delete persists reversible guarded dismissal, retaining history; manual Delete no longer throws from undefined x. All history retained, no inferred bank clearing, no age cutoff. Existing toolbar, categories and Betty bank-connect/MFA preserved. Only two Notebook runtime files changed; no SQL, roles or financial writes.
+
+**Verified / stopped:** Full canonical staged/live shared smoke and actual three-role preserved workflow tests passed. Betty deletion/dismissal persistence and restoration browser test uses simulated visibility responses only, no database mutation; real source and visibility readback unchanged. Sessions revoked. Exact default IDs verified: 263 versus prior 273, excluding 10 explicit provider removals. All 848 source rows and 575 cleared flags retained.
+
+**Pending / limitations:** Actual saved dismissal events currently zero. Cannot claim prior hard-deletions were recovered or all old visible entries resolved. Previously found 169 same-account/date/amount overlaps remain unverified accounting/source relationships; no blanket hiding or cleared-status rewrite. First held candidate used stale exact 273 journal expectation; fresh read-only count 275 preserved as exact test gate. No new financial transactions. Prior bank incident remains disclosed below. Evidence/source/recovery .prographics-release/notebook-visibility-package-20261023. Command Board prior auto-review rejection remains; no workaround.
+
 ## Betty bank connection — October 22, 2026 — LIVE ACCEPTED
 
 **What / where:** tools.caresmn.com/prographics, deployment dpl_73R4Wz5hZtKCNNr25LcwCTZUmna1. Exact source .prographics-release/guarded-230e0024-afc0-41b4-8927-4603b6db3020. Recovery app dpl_FjduJ44oQjydBx5XqPM33RyYXKs1.
