@@ -3,6 +3,7 @@ import {safeUrl} from './core.mjs';
 import './client-task-checklist.css';
 
 const statuses = ['Not started', 'In progress', 'Waiting', 'Complete'];
+const peopleFor = owner => [...new Set((owner || '').split(/\s*\+\s*|;\s*/).map(part => part.split(/[—–]/)[0].trim().toLowerCase()).filter(Boolean))];
 function sourceLabel(task) {
   const date = (task.sourceKey || task.id || '').match(/2026(\d{2})(\d{2})/);
   return date ? `${date[1]}/${date[2]}` : 'Source';
@@ -12,6 +13,9 @@ export default function ClientTaskChecklist({tasks, onChange}) {
   const [expanded, setExpanded] = useState(null);
   const [filter, setFilter] = useState('Open');
   const [query, setQuery] = useState('');
+  const [person, setPerson] = useState('all');
+  const [sort, setSort] = useState('earliest');
+  const people = [...new Set(tasks.flatMap(task => peopleFor(task.owner)))].sort();
   const change = (id, patch) => onChange(tasks.map(task => task.id === id ? {...task, ...patch} : task));
   function statusChange(task, status) {
     const patch = {status};
@@ -24,18 +28,21 @@ export default function ClientTaskChecklist({tasks, onChange}) {
   }
   const visible = tasks.filter(task =>
     (filter === 'All' || (filter === 'Complete' ? task.status === 'Complete' : task.status !== 'Complete')) &&
+    (person === 'all' || (person === 'unassigned' ? !task.owner?.trim() : peopleFor(task.owner).includes(person === 'mine' ? 'kari' : person))) &&
     [task.text, task.owner, task.evidence, task.sourceKey].join(' ').toLowerCase().includes(query.toLowerCase())
-  );
+  ).sort((a,b) => sort === 'original' ? 0 : !a.due ? (b.due ? 1 : 0) : !b.due ? -1 : (sort === 'latest' ? -1 : 1) * a.due.localeCompare(b.due));
   return <section className="task-checklist" aria-label="Client task checklist">
     <div className="task-checklist-tools">
       <h3>Tasks <small>{tasks.filter(t => t.status !== 'Complete').length} open</small></h3>
       <input aria-label="Find client task" placeholder="Find a task or person…" value={query} onChange={e => setQuery(e.target.value)}/>
       <select aria-label="Task list view" value={filter} onChange={e => setFilter(e.target.value)}>{['Open', 'All', 'Complete'].map(value => <option key={value}>{value}</option>)}</select>
+      <select aria-label="Filter tasks by person" value={person} onChange={e => setPerson(e.target.value)}><option value="all">Everyone</option><option value="mine">My tasks (Kari)</option>{people.map(name => <option key={name} value={name}>{name[0].toUpperCase()+name.slice(1)}</option>)}<option value="unassigned">Unassigned</option></select>
+      <select aria-label="Sort tasks" value={sort} onChange={e => setSort(e.target.value)}><option value="earliest">Due: earliest first</option><option value="latest">Due: latest first</option><option value="original">Original order</option></select>
     </div>
     <div className="task-sheet-scroll" role="region" aria-label="Task rows" tabIndex={0}>
       <table className="task-sheet">
         <colgroup><col className="task-col-check"/><col/><col className="task-col-person"/><col className="task-col-date"/><col className="task-col-status"/><col className="task-col-source"/></colgroup>
-        <thead><tr><th scope="col"><span className="task-sr-only">Done</span>✓</th><th scope="col">Task</th><th scope="col">Person</th><th scope="col">Due</th><th scope="col">Status</th><th scope="col">Ref</th></tr></thead>
+        <thead><tr><th scope="col"><span className="task-sr-only">Done</span>✓</th><th scope="col">Task</th><th scope="col">Person</th><th scope="col" aria-sort={sort === 'original' ? 'none' : sort === 'earliest' ? 'ascending' : 'descending'}><button className="task-sort-due" aria-label="Reverse due date sort" onClick={() => setSort(sort === 'earliest' ? 'latest' : 'earliest')}>Due {sort === 'earliest' ? '↑' : sort === 'latest' ? '↓' : '↕'}</button></th><th scope="col">Status</th><th scope="col">Ref</th></tr></thead>
         <tbody>{visible.map(task => <React.Fragment key={task.id}>
           <tr className={task.status === 'Complete' ? 'task-is-complete' : ''}>
             <td><input type="checkbox" aria-label={`Complete task: ${task.text || 'Untitled'}`} checked={task.status === 'Complete'} onChange={e => statusChange(task, e.target.checked ? 'Complete' : task.statusBeforeComplete && task.statusBeforeComplete !== 'Complete' ? task.statusBeforeComplete : 'Not started')}/></td>
@@ -55,6 +62,6 @@ export default function ClientTaskChecklist({tasks, onChange}) {
         </React.Fragment>)}{!visible.length && <tr><td colSpan={6} className="task-empty">{tasks.length ? 'No tasks in this view.' : 'No tasks yet.'}</td></tr>}</tbody>
       </table>
     </div>
-    <button className="task-add" onClick={() => {setFilter('All');setQuery('');onChange([...tasks,{id:crypto.randomUUID(),text:'',owner:'',due:'',status:'Not started',evidence:''}]);}}>+ Add task</button>
+    <button className="task-add" onClick={() => {setFilter('All');setQuery('');setPerson('all');onChange([...tasks,{id:crypto.randomUUID(),text:'',owner:'',due:'',status:'Not started',evidence:''}]);}}>+ Add task</button>
   </section>;
 }
