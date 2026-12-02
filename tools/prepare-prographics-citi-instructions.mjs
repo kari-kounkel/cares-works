@@ -1,0 +1,25 @@
+import fs from 'node:fs';import path from 'node:path';import {sourceFiles} from './deployment-guards.mjs';
+const base='.prographics-release/guarded-3ef0be8a-39e3-40c4-8b99-1148911dadcf',dir='.prographics-release/citi-reconciliation-20261202',root=dir+'/source';
+if(JSON.parse(fs.readFileSync(base+'/release-report.json')).phase!=='production-accepted')throw Error('Unaccepted base');
+for(const f of sourceFiles(base)){const out=path.join(root,f.file);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,f.bytes)}
+const replace=(s,a,b)=>{if(s.split(a).length!==2)throw Error('Changed source anchor '+a.slice(0,70));return s.replace(a,b)};
+fs.copyFileSync('src/components/ProGraphicsBankPdfInstructions.jsx',root+'/src/components/ProGraphicsBankPdfInstructions.jsx');
+fs.copyFileSync('src/components/ProGraphicsCitiStatementFiles.jsx',root+'/src/components/ProGraphicsCitiStatementFiles.jsx');
+let file=root+'/src/pages/LedgerWorkspace.jsx',s=fs.readFileSync(file,'utf8');
+s="import BankPdfInstructions,{BankPdfHelpDialog} from '../components/ProGraphicsBankPdfInstructions';\n"+s;
+s="import ProGraphicsCitiStatementFiles from '../components/ProGraphicsCitiStatementFiles';\n"+s;
+s=replace(s,"  const [bankTab,setBankTab]=useState('activity');","  const [bankTab,setBankTab]=useState('activity');\n  const [statementHelp,setStatementHelp]=useState(null);");
+s=replace(s,'const books = (entity.rawEntries || []).filter(e => e.account_id === acctId);',"const books = (entity.rawEntries || []).filter(e => e.account_id === acctId).map(row=>pgRehab&&/^Citi Card /i.test(rawA?.name||'')?{...row,statement_feed_category:classifications.find(c=>c.entry_id===row.id)?.category||row.category||undefined}:row);");
+const helpStart=s.indexOf('<b>CorTrust statement download</b>'),helpEnd=s.indexOf('<label style={{ ...btnPaper(N.green), cursor: reconStmtBusy',helpStart);
+if(helpStart<0||helpEnd<0)throw Error('Original download instructions changed');
+const original=s.slice(helpStart,helpEnd);s=s.slice(0,helpStart)+"{pgRehab?<BankPdfInstructions accountName={acctFilter}/>:<>"+original+"</>}"+s.slice(helpEnd);
+const print='{recs.length > 0 && <button onClick={() => printReconHistory(a.name, recs, isLiab)} style={btnPaper(N.blueDark)}>🖨 Print report</button>}';
+s=replace(s,print,"{pgRehab?<div style={{display:'flex',gap:8,flexWrap:'wrap'}}><button onClick={()=>setStatementHelp(a.name)} style={btnPaper(N.blueDark)}>PDF instructions</button>"+print+"</div>:<>"+print+"</>}");
+s=replace(s,'{body}{reconCleanup&&',"{body}{statementHelp&&<BankPdfHelpDialog accountName={statementHelp} onClose={()=>setStatementHelp(null)} colors={N} buttonStyle={btnPaper}/ >}{reconCleanup&&");
+s=replace(s,'{recs.length === 0 ? (',"{pgRehab&&/^Citi Card /i.test(a.name)&&<ProGraphicsCitiStatementFiles client={nativeClient} org={liveOrgId} account={a.id}/>}\n              {recs.length === 0 ? (");
+s=replace(s,'const buildProgress = pgRehab ? [','const buildProgress = pgRehab ? [{label:"Bank statement PDFs",items:[["Select bank/card account before Statements; Citi View All Statements instructions","done"]]},');
+fs.writeFileSync(file,s);
+file=root+'/src/components/ProGraphicsStatements.jsx';s=fs.readFileSync(file,'utf8');s="import BankPdfInstructions from './ProGraphicsBankPdfInstructions';\n"+s;
+s=replace(s,"padding:12}}><label>Statement account", "padding:12}}><div style={{flexBasis:'100%'}}><BankPdfInstructions accountName={accounts.find(a=>a.id===account)?.name||''}/></div><label>Statement account");fs.writeFileSync(file,s);
+let release=fs.readFileSync('.prographics-release/check-numbers-20261202/release.mjs','utf8').replaceAll('check-numbers-20261202','citi-reconciliation-20261202').replaceAll('dpl_Xq5AwVN1dejeuEnypsKa8eg9FnW2','dpl_AL5wjMEPSRgHrEy3Fgck173RxHeu');fs.writeFileSync(dir+'/release.mjs',release);
+console.log('Prepared statement instructions only on latest accepted source.');
