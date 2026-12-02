@@ -1,0 +1,15 @@
+# ProGraphics check-number display — December 2
+
+Live accepted deployment: `dpl_AL5wjMEPSRgHrEy3Fgck173RxHeu` at https://tools.caresmn.com/prographics. Exact accepted source: `.prographics-release/guarded-3ef0be8a-39e3-40c4-8b99-1148911dadcf`. Do not deploy the unrelated dirty root. Previous intermediate accepted check-label deployment: dpl_Xq5AwVN1dejeuEnypsKa8eg9FnW2; prior reconciliation workspace: dpl_2XkcnsLp2njeJVTvRbPbt5q5T8Mb.
+
+Kari explicitly directed leaving Speed Pro's61.33 check12218, November14, outstanding until the end of December for Betty to decide. Do not delete it, clear it, reverse its payment, or issue another check. This was a display correction only, with no financial/database/bank-connection change and no reminder/automatic future action created.
+
+Reconciliation rows now display saved check references before payees, e.g. `Check #12218 · Speed Pro`. Checkbox accessible labels include the number. The same helper displays check numbers in optional leftover review, and supports customer check references on money received. Existing descriptions already containing the check number are not duplicated; non-check references are not relabeled as checks. Leading zeros remain text. Other organizations retain their previous LedgerWorkspace labels through the explicit ProGraphics condition.
+
+Only the bounded LedgerWorkspace display/progress additions, ProGraphicsReconciliationCleanup label import/rendering, and new pure prographicsCheckLabel helper changed. No workflow, selection logic, amount, category, posting, reconciliation, check printing, PDF, invoice, PO, role, bank sync, source association or bank cursor change.
+
+Four meaningful check-label cases passed, both modified JSX files parsed, React/accessibility review passed, and fresh guarded builds passed. Staged/live Chrome under Betty's actual role verified the visible SpeedPro number/payee at desktop and390px mobile widths, accessible checkbox label and an unchecked outstanding record. All test business writes were blocked; no bank sync or financial action occurred. Shared CARES/Minuteman routes also passed. The immediate post-promotion gate saw a stale login module/MIME response; source/configuration receipts and the entire fresh live browser suite then passed. The failure is retained in the accepted release report. No rollback or balancing operation was performed.
+
+Database reread confirmed the entire SpeedPro entry unchanged, still uncleared with no reconciliation ID. All ProGraphics reconciliation and native-journal hashes matched the pre-change checkpoint. Kari reports CorTrust complete through November30 and US Bank working correctly; preserve those completed records and subsequent user activity.
+
+Next release starts from the accepted3ef0be8a source above, not the historical input paths in a preparation recipe. Do not rerun earlier October undo/cutoff scripts or revive dismissed copies. Earlier unrelated void/category-clear/account-display work remains separate and was not included.
