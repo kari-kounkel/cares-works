@@ -1,0 +1,17 @@
+import fs from 'node:fs';import path from 'node:path';import {sourceFiles} from './deployment-guards.mjs';
+const base='.prographics-release/guarded-55ab1c40-bdc4-4198-b01b-7bb5bc750436',dir='.prographics-release/invoice-void-20261206',root=dir+'/source';
+const report=JSON.parse(fs.readFileSync(base+'/release-report.json'));if(report.phase!=='production-accepted')throw Error('Unaccepted base');
+for(const file of sourceFiles(base)){const out=path.join(root,file.file);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,file.bytes);}
+for(const f of ['src/lib/prographicsVoiding.js','src/components/ProGraphicsVoidHistory.jsx'])fs.copyFileSync(f,root+'/'+f);
+const replace=(s,a,b)=>{if(s.split(a).length!==2)throw Error('Source anchor changed: '+a.slice(0,80));return s.replace(a,b)};
+const file=root+'/src/pages/LedgerWorkspace.jsx';let s=fs.readFileSync(file,'utf8');
+s="import {confirmOperationalVoid} from '../lib/prographicsVoiding';\nimport ProGraphicsVoidHistory from '../components/ProGraphicsVoidHistory';\n"+s;
+s=replace(s,'  const [accountingSource,setAccountingSource]=useState(null);',"  const [accountingSource,setAccountingSource]=useState(null);\n  const [voidHistory,setVoidHistory]=useState(null);\n  async function openVoidHistory(id){const {data,error}=await supabase.rpc('prographics_invoice_void_history',{book:nativeBookId,invoice_id:id});if(error){window.alert(error.message);return;}setVoidHistory(data);}");
+s=replace(s,'      if(!window.confirm(`Void invoice #${v.number}? Customer details and items will be cleared, the amount will be zero, and the original will remain in the private audit. Paid or issued invoices cannot be voided here.`))return;\n','');
+s=replace(s,"const source=await accountingRequest(nativeClient,'inspect_invoice',nativeBookId,{id:v.id});\n        const {error}=await supabase.rpc('prographics_void_draft',{book:nativeBookId,invoice_id:v.id,fingerprint:source.fingerprint});","const prepared=await supabase.rpc('prographics_invoice_void_preview',{book:nativeBookId,invoice_id:v.id});\n        if(prepared.error)throw prepared.error;\n        const source=prepared.data,confirmation=confirmOperationalVoid(source);\n        if(!confirmation)return;\n        const {error}=await supabase.rpc('prographics_void_invoice',{book:nativeBookId,invoice_id:v.id,fingerprint:source.fingerprint,confirmation});");
+s=replace(s,'            const voided = v.status === "Void";',`            const voided = v.status === "Void";
+            if(pgRehab&&voided)return <div key={v.id} data-operational-invoice={v.id} style={{padding:'12px 16px',borderBottom:'1px solid '+N.rule,display:'flex',alignItems:'center',gap:12}}><button onClick={()=>setOpenInv(v)} style={btnPaper(N.muted)}>#{v.number} · VOID</button>{canViewSourceHistory&&<button onClick={()=>openVoidHistory(v.id)} style={btnPaper(N.blueDark)}>Original / accounting review</button>}</div>;`);
+s=replace(s,'{body}{statementHelp&&','{body}{voidHistory&&<ProGraphicsVoidHistory records={voidHistory} onClose={()=>setVoidHistory(null)}/ >}{statementHelp&&');
+s=replace(s,'const buildProgress = pgRehab ? [','const buildProgress = pgRehab ? [{label:"Invoice void correction",items:[["Three confirmations; sent invoices can be voided; original privately retained","done"]]},');fs.writeFileSync(file,s);
+fs.copyFileSync('supabase/migrations/20261207034203_prographics_operational_invoice_void_only.sql',dir+'/void-only.sql');
+console.log('Prepared void-only correction on accepted source. Production records unchanged.');
