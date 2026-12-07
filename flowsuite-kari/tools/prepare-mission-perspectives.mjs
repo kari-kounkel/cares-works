@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+import {vercel} from '../../tools/mmp-runtime.mjs';
+const dir='private/hosted/mission-perspectives-20261206',stage=path.resolve(dir,'source');
+const live=await vercel('/v4/aliases/flowsuite-kari-preview.vercel.app');
+const deployment=live.deployment.id,tree=await vercel('/v6/deployments/'+deployment+'/files'),files=[];
+function walk(nodes,p=''){for(const n of nodes){const f=p+n.name;if(n.children)walk(n.children,f+'/');else files.push({file:f.replace(/^src\//,''),sha:n.uid});}}walk(tree);
+fs.mkdirSync(stage,{recursive:true});
+const roots=fs.readdirSync('private/hosted',{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>'private/hosted/'+x.name+'/source');
+let cursor=0;await Promise.all(Array.from({length:5},async()=>{while(cursor<files.length){const f=files[cursor++];if(f.file.includes('..')||path.isAbsolute(f.file)||/^(private|\.env)/.test(f.file))throw Error('Unsafe source');let bytes;for(const root of [stage,...roots]){const p=path.join(root,f.file);if(fs.existsSync(p)){const b=fs.readFileSync(p);if(createHash('sha1').update(b).digest('hex')===f.sha){bytes=b;break;}}}if(!bytes){const r=await vercel('/v8/deployments/'+deployment+'/files/'+f.sha);bytes=Buffer.from(r.data,'base64');}if(createHash('sha1').update(bytes).digest('hex')!==f.sha)throw Error('Source mismatch '+f.file);fs.mkdirSync(path.dirname(stage+'/'+f.file),{recursive:true});fs.writeFileSync(stage+'/'+f.file,bytes);}}));
+fs.writeFileSync(dir+'/baseline.json',JSON.stringify({deployment,project:'prj_nYvB0otIeyWqWvRFeP0Ue7VmKu15',files},null,2));
+if(!fs.existsSync(stage+'/node_modules'))fs.symlinkSync(path.resolve('node_modules'),stage+'/node_modules','junction');
+console.log(JSON.stringify({deployment,files:files.length,stage,productionChanged:false}));

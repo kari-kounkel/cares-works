@@ -1,0 +1,125 @@
+FLOWSUITE KARI — THE VAULT / THE QUEUE / THE WEEK
+December 6–7, 2026. Owner review preview; not production acceptance.
+
+REVIEW URL
+https://flowsuite-kari-8dzi0cwjc-kari-kounkels-projects.vercel.app/
+Default: The Week. Explicit routes: #The%20Week, #The%20Queue, #The%20Vault.
+Normal private KARI authentication is retained. A separate preview origin may
+require signing in. No new user, password, permissions or login method was added.
+
+IDENTITY / ISOLATION
+Repository: https://github.com/kari-kounkel/cares-works.git
+Repository folder: C:/dev/cares-works; current branch: main.
+No branch switch or worktree mutation was performed in the shared dirty checkout.
+Isolated source: flowsuite-kari/private/hosted/mission-perspectives-20261206/source.
+Baseline: dpl_Goy2EVZHSiRGA19Rwd7DJYHYTD6C, existing KARI Vercel project
+prj_nYvB0otIeyWqWvRFeP0Ue7VmKu15. Review candidate:
+dpl_EPMPqpTN38TAdXAn7LP9VAivkbZk.
+Database: existing private KARI iavbdjouaqgpsyorkjdv, not RAV Pro's database.
+Customer platform remains FlowSuite Pro. No tenant or infrastructure migration.
+Stable KARI alias and flowsuite.caresmn.com are not changed by this assignment.
+
+IMPLEMENTED
+The Week is the default landing view in the isolated preview. Three prominent
+navigation entries and matching perspective controls reuse the approved shell,
+authentic existing emblem, fonts, white workspace, blue and green accents.
+Existing Today, Calendar, Clients, Email, Ask Kari, projects and document routes remain.
+
+The Queue references project next actions, existing project/client tasks, meeting
+follow-ups, AI assignments and decisions. Owner and status filters; original
+deadlines and statuses; context with next action, blockers, evidence and separate
+planned/built/tested/deployed/delivered/accepted/paid fields where recorded.
+Unrecorded phases remain unrecorded; deployed is never treated as accepted or paid.
+Open & work on original uses the existing task/project/calendar workspace.
+
+Selecting work for a week stores ONLY canonical item keys in an existing-kind
+settings record, mission-control-perspectives, using the existing kari_save RPC
+and expected-version concurrency protection. No commitment is copied.
+Removing a selection leaves its original record and deadline unchanged.
+The first real selection will create that settings row; tests did not create it
+in production. No work was selected on Kari's behalf.
+
+The Week is Monday–Sunday in America/Chicago. Existing Google and read-only
+Outlook event adapters and cross-provider merging are reused. Declined/canceled
+invitations are excluded in this view. Events open the existing meeting notes,
+appointment actions and follow-up workspace. Two appointments initially show per
+day, with a working expansion for additional appointments. Selected work is
+organized Today / Coming Up / Not Ready. Overdue work does not automatically
+become selected or urgent. Source-record status is not changed by readiness.
+Upcoming preparation and original proposals/payment-status access are available.
+No revenue, payment amount, acceptance or AI progress was invented.
+Calendar gaps use an exposed editable planning window; they are not available
+working hours promised by Kari. Placeholder event end times remain source data.
+Background source refresh pauses while a meeting context is open.
+
+The Vault indexes saved resource locations and specifications, decisions/rules,
+completed projects, completed tasks, engagement documents and loaded history.
+Search and collection filtering reuse original records. Ideas are not converted
+to assignments. Local files are neither uploaded nor exposed through hosting.
+
+REUSE / SOURCE MAP
+kari_records: projects, clientWorkspace.tasks, assignments, decisions, resources,
+existing settings-kind storage and kari_save concurrency/audit behavior.
+kari_activity: loaded historical evidence, original project links.
+kari_meeting_notes: original follow-ups and the existing meeting workspace.
+field-discovery service / kari_discoveries: existing client tasks.
+kari-engagement-documents service: existing documents and recorded statuses.
+kari-calendar service: Google / Microsoft listing; TodayWorkspace merging,
+AppointmentLinks and Meeting components; operational-calendar collection,
+Monday-week, Central-time and gap calculations.
+No SQL migration, table, service, paid dependency, credential or RLS change.
+
+BOUNDED SOURCE CHANGES
+New src/MissionPerspectives.jsx, src/mission-perspectives.mjs and
+src/mission-perspectives.css. Only src/main.jsx changed among deployed baseline
+files; 161 other deployed files preserved by SHA-1 comparison. The current local
+main.jsx is older, so it was NOT used to overwrite the deployed baseline.
+Durable full overlay: tools/patches/mission-perspectives-main.jsx.
+Preparation/build/preview scripts and model/browser checks are under tools/.
+Preview script has no publish mode and assigns no production domain.
+
+VERIFICATION
+18 model/database regression checks passed, including weekly boundaries,
+selection/reload semantics, completed-work retrieval, unchanged deadlines,
+existing-RPC persistence, stale-write rejection and other-user isolation.
+Isolated Chrome sample browser checks passed at 1536 / 820 / 390 widths:
+default landing, tabs, filters, Vault search, select/reload, source-work navigation,
+Calendar/Projects/Clients regressions, no page overflow and non-owner denial.
+All browser mutations were intercepted; no real sale, task, appointment, email,
+draft, invoice, payment or acceptance was changed.
+Fresh database read verified RLS enabled on records/history/meeting/doc tables.
+Another authenticated identity sees 0 records, 0 history and 0 meeting notes.
+Direct document-table reads remain denied; its existing service is reused.
+Current-record rendering additionally uses a private, freshly read snapshot:
+206 non-signature records plus current client tasks/meeting follow-ups/doc titles
+and 27 primary-calendar events for Dec 7–13. This is actual source information,
+rendered under an intercepted browser session, NOT a live provider-write test.
+Screenshots: private/hosted/mission-perspectives-20261206/actual-screenshots/.
+Synthetic browser screenshots remain separately under screenshots/.
+Source build and hosted browser acceptance evidence are in the same private folder.
+No claim of exhaustive regression of every unrelated workspace is made: source
+hash preservation plus named route tests establish the bounded evidence.
+
+LIMITS / DEPENDENCIES
+The Command Board uses a separate CARES database. It is linked, not synchronized
+or copied. Its assignments are NOT silently counted as Queue coverage. A safe
+owner-scoped read bridge needs a separately reviewed implementation boundary.
+Vault searches registered resources and loaded history (latest 500), not all of
+OneDrive, repositories, manuscripts, unregistered blueprints or private files.
+No automatic filesystem crawling, document ingestion or idea authorization.
+Project/assignment records contain stale October/November dates and summaries.
+They remain as recorded. This presentation pass does not reconcile each promise,
+validate every old status, manufacture deadlines or mark anything complete.
+Full financial obligations/collections are not inferred from proposal totals.
+Current document tracking inconsistencies from the continuity audit remain.
+The live preview uses existing authenticated providers when Kari signs in;
+sample mutation tests and actual read-only snapshots are not live edit acceptance.
+
+NEEDS KARI
+Review the three views. Production publication remains explicitly unapproved.
+Choosing weekly deliverables is available; no blanket schedule or priority was
+assigned for Kari. No other decision or credential is required for this bounded
+preview. Board bridging and broader Vault ingestion remain separate scope.
+
+No external messages, client invitations, production domains, Frazer actions,
+accounting transactions or client permissions were changed.
