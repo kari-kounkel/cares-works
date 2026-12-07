@@ -1,0 +1,102 @@
+.rv-sales { display: grid; gap: 1rem; color: #13263e; }
+.rv-sales label { display: grid; gap: .35rem; min-width: 0; }
+.rv-sales :is(input, select, textarea) {
+  width: 100%; min-width: 0; padding: .55rem; border: 1px solid #a8bdd5;
+  border-radius: .45rem; background: #fff; color: #13263e;
+}
+.rv-sales button { min-height: 2.5rem; }
+.rv-sale-fields, .rv-sale-comparison {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); align-items: end; gap: .7rem;
+}
+.rv-sales fieldset { border: 1px solid #b4c9df; border-radius: .6rem; padding: .8rem; margin: 0 0 .9rem; min-width: 0; }
+.rv-sales legend { font-weight: 700; padding: 0 .4rem; }
+.rv-payment-line { margin-bottom: .8rem; }
+.rv-sales .rv-sale-check { display: flex; align-items: center; margin: .7rem 0; }
+.rv-sales .rv-sale-check input { width: auto; }
+.rv-sale-matches { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin-top: .4rem; }
+.rv-calendar > section + section { border-top: 1px solid #b4c9df; padding-top: .75rem; }
+.rv-sale-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .3rem; }
+.rv-sale-week article { display: grid; gap: .3rem; align-content: start; padding: .4rem; background: #edf4fc; border-radius: .4rem; }
+.rv-sale-week small { display: block; }
+.rv-sale-week .rv-sale-outside { background: #f3f5f7; }
+.rv-sale-week button { padding: .35rem; overflow-wrap: anywhere; text-align: left; }
+.rv-sale-week .rv-sale-pending { background: #fff5db; color: #553700; }
+.rv-sale-flag { color: #a1232d; font-size: .82rem; font-weight: 700; }
+.rv-sale-detail { margin: 0; overflow-wrap: anywhere; }
+.rv-sale-detail dt { font-weight: 700; }
+.rv-sale-detail dd { margin: 0 0 .5rem; }
+.rv-sale-comparison { align-items: start; }
+.rv-trades { display: grid; gap: .75rem; }
+@media (max-width: 850px) {
+  .rv-sale-week { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .rv-sale-week { grid-template-columns: 1fr; }
+}
+
+.rv-sales-form{background:linear-gradient(135deg,#fff,#f7fbff);border:1px solid #b8d9f3!important;padding:24px!important;box-shadow:0 12px 35px #173e7210}
+.rv-sale-form-heading{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:12px}.rv-sale-form-heading h2{font-size:28px;margin:6px 0}.rv-pending-pill{background:#fff3cf;color:#735000;border:1px solid #e9d690;border-radius:30px;padding:8px 12px;font-size:13px;font-weight:600}.rv-sale-section-nav{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 20px}.rv-sale-section-nav button{background:white;border:1px solid #b6d6f1;border-radius:30px;padding:7px 13px;color:#075ac5;min-height:34px}
+.rv-sales-form fieldset{background:white;border-color:#c3dbee;border-radius:12px;padding:18px;margin-bottom:20px;scroll-margin-top:16px}.rv-sales-form legend{font-size:17px;color:#114f88}.rv-sales-form label{font-size:14px;font-weight:500;gap:6px}.rv-sales-form :is(input,select){font-size:16px;height:40px;padding:7px 10px;border-color:#bfd2e3}.rv-sales-form input:focus,.rv-sales-form select:focus,.rv-sales-form textarea:focus{outline:2px solid #1585ff;outline-offset:1px}
+.rv-payment-line{position:relative;padding:14px 50px 14px 14px;background:#f2f8ff;border:1px solid #d5e5f3;border-radius:10px;grid-template-columns:repeat(3,minmax(130px,1fr));gap:10px}.rv-sales .rv-remove-payment{position:absolute;right:10px;top:35px;width:30px;height:32px;min-height:32px;padding:0;margin:0;border:0;border-radius:6px;background:#ffeded;color:#be2335;font-size:25px;line-height:1;cursor:pointer}.rv-sales .rv-remove-payment:hover{background:#ffdae0}.rv-sales-form .rv-sale-check{font-size:16px;font-weight:600;scroll-margin-top:20px}.rv-sales-form .rv-sale-check input{height:20px;width:20px;accent-color:#0878f9}
+.rv-sale-product{display:block;padding:4px 0 14px}.rv-sale-product+.rv-sale-product{border-top:1px solid #d6e6f2;padding-top:14px}.rv-product-price{margin:8px 0 0;color:#3e627e;font-size:14px}.rv-product-price strong{margin-left:10px;color:#075fad}.rv-sale-submit-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px;background:#edf7ff;border:1px solid #c2dbf0;border-radius:10px}.rv-sale-submit-bar span{margin-right:auto;font-size:13px;color:#3c607d}.rv-sale-submit-bar button:first-of-type{background:#076bfa;color:white;border:0;padding:11px 18px;border-radius:8px}.rv-sale-submit-bar button:last-child{background:white;border:1px solid #bdd3e7;border-radius:8px;padding:10px 15px}
+@media(max-width:1000px){.rv-payment-line{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.rv-sales-form{padding:14px!important}.rv-sales-form fieldset{padding:12px}.rv-payment-line{grid-template-columns:1fr;padding:12px 48px 12px 12px}.rv-sale-form-heading h2{font-size:24px}.rv-sale-submit-bar button{flex:1}}
+
+.rv-history-summary{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#eef7ff;border:1px solid #c4dff3;border-radius:10px;padding:12px;margin:12px 0;font-size:14px}.rv-history-summary button{background:#fff;border:1px solid #8bb9e2;border-radius:7px;padding:8px 12px;color:#075bac}.rv-sale-week .rv-sale-history{background:#fff;border:1px solid #c1d8e9;color:#254c70;font-size:13px}.rv-sale-history small{color:#537a67;font-size:11px}.rv-history-notes{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5faff;border:1px solid #cddfec;border-radius:10px;padding:16px;margin:12px 0;line-height:1.6}.rv-history-detail .button-link{display:inline-block;padding:9px 12px;border:1px solid #b0cfe7;border-radius:7px;text-decoration:none;color:#075ac5;background:#f4faff;margin:8px}.rv-history-stocks strong{display:block}
+
+/* Compact calendar controls; source history is available on demand. */
+.rv-sales .rv-calendar-toolbar{padding:16px 20px;display:grid;gap:10px}
+.rv-sales .rv-calendar-toolbar>header{margin:0;gap:12px;align-items:center}
+.rv-calendar-toolbar h2{margin:0;font-size:20px}.rv-calendar-actions{display:flex;gap:8px}
+.rv-calendar-month-row{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.rv-sales .rv-calendar-month-row label{font-size:12px;gap:3px;flex:0 1 265px}
+.rv-sales .rv-calendar-month-row input{font-size:23px;font-weight:750;height:46px;padding:6px 10px;color:#102d53;background:#f4f9ff;border-color:#a9c8ec}
+.rv-calendar-totals{display:grid;gap:3px;font-size:14px}.rv-calendar-totals strong{font-size:14px}.rv-calendar-totals small{font-size:12px;color:#4e6681}
+.rv-calendar-history{font-size:12px;color:#506780}.rv-calendar-history summary{cursor:pointer;width:fit-content}.rv-calendar-history .rv-history-summary{margin:8px 0 0;padding:8px;font-size:12px}
+.rv-sales .rv-calendar{padding:14px}.rv-calendar>section>p{margin:6px 0 12px;font-size:13px}.rv-sales .rv-review-day{font-size:12px;min-height:30px;padding:5px 8px;width:fit-content}
+@media(max-width:560px){.rv-sales .rv-calendar-toolbar{padding:12px}.rv-calendar-month-row{gap:10px}.rv-sales .rv-calendar-month-row label{flex-basis:100%}.rv-calendar-totals{font-size:13px}.rv-calendar-toolbar h2{font-size:18px}.rv-calendar-actions{gap:5px}.rv-calendar-actions button{padding:6px 9px}}
+
+.rv-calendar-entry-edit{display:grid;gap:12px;margin:14px 0;padding:14px;border:1px solid #bad9f4;border-radius:10px;background:#f8fbff}.rv-calendar-entry-edit textarea{font:inherit;padding:10px;min-height:160px}.rv-calendar-entry-edit>div:last-child{display:flex;gap:8px;flex-wrap:wrap}
+
+/* RAV calendar: fixed days, nearby sale details and guided entry. */
+.rv-calendar{max-height:72vh;overflow:auto;position:relative;padding:12px!important;overscroll-behavior:contain}
+.rv-calendar>section,.rv-weekday-row{min-width:770px}
+.rv-weekday-row{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:sticky;top:-12px;background:#fff;z-index:2;padding:10px 0;text-align:center}
+.rv-calendar .rv-sale-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.rv-calendar .rv-sale-week>article{height:190px;min-height:190px;display:flex;flex-direction:column;overflow:hidden;padding:7px;gap:4px}
+.rv-day-heading{display:flex;align-items:center;justify-content:space-between;min-height:28px}
+.rv-sales .rv-day-lock{padding:3px!important;width:28px;height:28px;min-height:28px;background:transparent;border:0;display:grid;place-items:center}
+.rv-day-entries{overflow-y:auto;display:flex;flex-direction:column;gap:5px;min-height:0;scrollbar-width:thin}
+.rv-sales .rv-sale-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px!important;flex-shrink:0;overflow-wrap:anywhere;border:1px solid #d1dce9;border-radius:8px;font-size:13px;min-height:58px}
+.rv-sale-tile span{font-size:12px}.rv-sale-tile small{font-size:11px;color:inherit}.rv-sales .rv-sale-pending{border-left:4px solid #d18b00}
+.rv-fp{display:inline-block;padding:1px 4px;margin-left:4px;border:1px solid currentColor;border-radius:4px;font-size:10px}
+.rv-sales-window{width:min(820px,calc(100vw - 24px));max-height:90dvh;border:1px solid #cbd9ed;border-radius:16px;padding:20px;background:#fff;color:#10243c;box-shadow:0 20px 90px #071d4140}
+.rv-sales-window::backdrop{background:#0a1e3c66}.rv-sales-window .rv-panel{margin:0;padding:12px}.rv-window-close{margin-left:auto;display:block;font-size:24px!important;padding:2px 10px!important}
+.rv-sales-form fieldset[hidden]{display:none!important}.rv-sale-section-nav span{font-size:12px;padding:8px;color:#62748a}.rv-sale-section-nav [aria-current=step]{color:#005aff;border-bottom:3px solid #005aff;font-weight:700}
+.rv-sale-popover{position:fixed;z-index:1000;overflow:auto;background:white;border:1px solid #bacee8;border-radius:14px;box-shadow:0 12px 48px #10243c33;padding:10px;color:#10243c}
+.rv-sale-popover .rv-panel{padding:12px;margin:0}.rv-sale-popover .rv-sale-comparison{display:block}.rv-sale-popover h2{font-size:19px}.rv-sale-popover header{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.rv-choice-chips{display:flex;flex-wrap:wrap;gap:8px}.rv-choice-chips>span{display:flex;align-items:center;gap:5px;background:#eef5ff;border-radius:6px;padding:4px 8px}.rv-choice-chips button{padding:0 5px!important;color:#b42318!important}.rv-choice-add{display:flex;gap:8px;align-items:end;margin-top:12px}.rv-calendar-settings input[type=color]{height:40px}.rv-sale-choice{min-width:0}.rv-sales-window .rv-sale-submit-bar{position:sticky;bottom:-20px;background:white;padding:15px 5px}
+@media(max-width:700px){.rv-calendar .rv-sale-week>article{height:165px;min-height:165px}.rv-calendar{max-height:65dvh}.rv-sales-window{padding:10px}.rv-calendar-month-row{flex-wrap:wrap}.rv-sale-popover .rv-sale-fields{grid-template-columns:1fr}.rv-sales-window .rv-sale-fields{grid-template-columns:1fr}.rv-sale-section-nav{gap:0}.rv-sale-section-nav span{padding:5px}.rv-sale-popover{border-radius:14px 14px 6px 6px}}
+.rav-portal.rv-sale-popover,.rav-portal.rv-sales-window{min-height:0;display:block;background:#fff;height:auto}.rv-sale-popover>.rv-sales,.rv-sales-window>.rv-sales{width:100%}.rv-sales-window:not([open]){display:none}
+/* RAV-only acceptance feedback. No shared button or application styles. */
+.rav-portal .rv-sale-submit-bar .rv-step-next{background:#076bfa!important;color:#fff!important;border:1px solid #076bfa!important;opacity:1;min-width:82px;font-size:15px;visibility:visible}
+.rav-portal .rv-sale-submit-bar .rv-step-next:disabled{background:#dbe9fb!important;color:#254b7d!important;border-color:#bfd1e7!important;opacity:1}
+.rav-portal .rv-sale-submit-bar .rv-step-back{background:#fff!important;color:#075ac5!important;border:1px solid #bdd3e7!important;min-width:82px}
+.rav-portal .rv-sale-submit-bar .rv-step-next:hover:not(:disabled){background:#0055d9!important}
+.rv-calendar .rv-sale-week>article{height:240px;min-height:240px;gap:5px}
+.rv-calendar .rv-day-entries{overflow:visible;display:grid;gap:5px;flex:0 0 auto}
+.rav-portal .rv-sales .rv-sale-tile{display:flex;flex-direction:row;align-items:center;gap:4px;min-height:27px;height:27px;padding:0!important;border:0;border-radius:6px;background:transparent!important;color:var(--sale-ink);width:100%;overflow:hidden;text-align:left}
+.rv-sale-card-main{background:var(--sale-color);color:var(--sale-ink);display:flex;align-items:center;gap:5px;flex:1;min-width:0;height:100%;padding:5px 7px;border-radius:5px;font-size:12px!important}
+.rv-sale-card-main>strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;line-height:1.3;flex:1}
+.rv-sale-card-main .rv-tile-stock{font-size:11px;font-weight:500}
+.rv-sale-card-main em{font-size:10px;font-style:normal;font-weight:750}
+.rv-sale-card-main .rv-pending-dot{width:7px;height:7px;border-radius:50%;background:#895b00;flex-shrink:0}
+.rv-sales .rv-sale-tile.rv-sale-pending{border-left:0}
+.rv-sales .rv-fp{background:#e8ddff;color:#502b8f;border:0;border-radius:5px;margin:0;padding:5px;font-size:11px;align-self:stretch;display:grid;place-items:center;min-width:29px}
+.rv-sales .rv-day-more{padding:1px 3px;min-height:25px;width:100%;border:0;background:transparent;color:#075ac5;text-align:left;font-weight:700;font-size:12px}
+.rv-day-summary{padding:8px}.rv-day-summary header{display:flex;align-items:start;justify-content:space-between;gap:10px;margin-bottom:15px}.rv-day-summary h2{margin:0;font-size:19px}.rv-day-summary-list{display:grid;gap:7px}.rv-day-summary-list .rv-sale-tile{height:36px!important}.rv-day-summary .rv-sale-card-main>strong{white-space:normal}.rv-day-summary .rv-sale-card-main{font-size:13px}
+.rv-sale-overview>header{display:flex;align-items:stretch;gap:10px;flex-wrap:nowrap}.rv-sale-identity{border-radius:12px;padding:12px 15px;flex:1;min-width:0}.rv-sale-identity span{font-size:13px}.rv-sale-identity h2{margin:0;font-size:19px}.rv-sale-overview .rv-fp-large{padding:15px;min-width:65px;font-size:19px;align-self:stretch}.rv-sale-overview .rv-detail-close{background:transparent;border:0;padding:0 5px;font-size:24px;align-self:start;min-height:30px}.rv-sale-overview-meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:17px 0 9px}.rv-sale-overview-meta>span{font-size:11px;color:#526273}.rv-detail-table-wrap{max-width:100%;overflow:auto;background:#f3f7f5;border-radius:12px}.rv-detail-table{width:100%;border-collapse:collapse;font-size:12px}.rv-detail-table caption{text-align:left;padding:10px 12px;font-weight:700}.rv-detail-table th,.rv-detail-table td{padding:9px 8px;border-bottom:1px solid #dbe5e0;text-align:right;vertical-align:top}.rv-detail-table th:first-child{text-align:left}.rv-detail-table thead th{font-size:10px;color:#54675e;font-weight:500}.rv-detail-table tbody th{font-weight:600}.rv-detail-table tr:last-child>*{border-bottom:0}.rv-detail-table small{font-size:10px;color:#53645c;white-space:normal}.rv-sale-overview section{margin-top:20px}.rv-sale-overview h3{font-size:15px;margin-bottom:10px}.rv-customer-line{display:flex;gap:8px;justify-content:space-between;align-items:center;flex-wrap:wrap;font-size:13px}.rv-phone-button{display:inline-block;border:1px solid #aacbbb;border-radius:7px;padding:5px 9px;color:#17664c!important;text-decoration:none}.rv-customer-notes{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid #c5d2cb;border-radius:9px;min-height:45px;padding:10px;font-size:12px}.rav-portal .rv-detail-done{display:block;margin:12px 0 12px auto;background:#174f3c;color:#fff;border-color:#174f3c;font-weight:700}.rv-sale-revisions{margin:14px 0}.rv-sale-revisions summary{cursor:pointer;color:#426650;font-size:12px}
+@media(max-width:700px){.rv-calendar .rv-sale-week>article{height:240px;min-height:240px}.rv-calendar .rv-sale-week,.rv-calendar .rv-weekday-row{min-width:980px}.rv-sale-overview .rv-detail-table{font-size:11px}.rv-sale-overview .rv-detail-table td,.rv-sale-overview .rv-detail-table th{padding:8px 5px}.rv-sale-identity{padding:10px}.rv-sale-identity h2{font-size:17px}.rv-sale-overview .rv-fp-large{padding:10px;min-width:45px}}
+
+.rav-portal.rv-sale-popover{box-sizing:border-box;max-width:calc(100vw - 16px)}.rv-sale-overview .rv-detail-table{font-size:13px}.rv-sale-overview .rv-detail-table :is(th,td){background:transparent}.rv-sale-overview .rv-detail-table caption{font-size:13px}
+@media(max-width:700px){.rv-sale-overview .rv-detail-table{min-width:0!important;table-layout:fixed;width:100%;font-size:11px}.rv-sale-overview .rv-detail-table th,.rv-sale-overview .rv-detail-table td{white-space:normal;overflow-wrap:anywhere}.rv-sale-overview .rv-detail-table th:first-child{width:34%}.rv-sale-overview .rv-detail-table :is(th,td):not(:first-child){width:22%}.rv-sale-overview .rv-detail-table small{font-size:10px}}
+

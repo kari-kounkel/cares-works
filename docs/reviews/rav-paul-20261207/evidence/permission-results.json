@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "Actual authenticated sales and accounting identities resolve to correct roles",
+    "Live backend denies staff approval, lock, reopen, history edit and settings",
+    "Both QA identities denied access to actual RAV tenant",
+    "Reviewer lock and reopen persist in disposable QA organization; zero synthetic sales created in database"
+  ],
+  "realRavWrites": 0,
+  "pass": true,
+  "testFixturesRemoved": true,
+  "ravDataHashesUnchanged": true
+}

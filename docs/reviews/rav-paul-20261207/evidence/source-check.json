@@ -1,0 +1,16 @@
+{
+  "baseline": "dpl_H82FBt2ZDNfF1PWVRHqTZkvcKNW6",
+  "preservedFiles": 590,
+  "changed": [
+    "src/modules/mvi/RavSales.jsx",
+    "src/modules/mvi/RavSalesWindows.jsx",
+    "src/modules/mvi/rav-sales.css"
+  ],
+  "added": [
+    "src/modules/mvi/RavSalesPresentation.jsx"
+  ],
+  "mainViteBuildPassed": true,
+  "productionPublished": false,
+  "backendChanges": 0,
+  "schemaChanges": 0
+}

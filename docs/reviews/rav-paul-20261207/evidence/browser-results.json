@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "07: 0 sales; no day scrolling",
+    "08: 1 sales; no day scrolling",
+    "09: 5 sales; no day scrolling",
+    "10: 7 sales; no day scrolling",
+    "11: 15 sales; no day scrolling",
+    "7 and 15 sale summaries show every entry; opening sale retains detail/actions",
+    "Complete mixed-payment/trade/warranty/FP workflow, back, save/reload, approval, correction and lock/reopen: isolated fixture",
+    "Staff UI cannot approve, lock, unlock or edit reviewer settings"
+  ],
+  "realSalesWrites": 0,
+  "apiRequests": [],
+  "mode": "Local UI with persistent fictional fixtures; no live APIs",
+  "pass": true
+}
