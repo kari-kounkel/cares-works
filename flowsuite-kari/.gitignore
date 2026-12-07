@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.env*
+private/
+uploads/
+qa*/
+DELIVERY.json
+supabase/.temp/

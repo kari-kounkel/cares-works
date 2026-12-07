@@ -1,0 +1,13 @@
+import React,{useEffect,useRef,useState} from 'react';
+import {assignmentMessage,assignmentMailer} from './assignment-email.mjs';
+export default function AssignmentEmail({assignment,request,preview=false}){
+ const session=useRef(null);if(!session.current)session.current=assignmentMailer({request,payload:assignmentMessage({...assignment,preview}),client:assignment.client,preview});
+ const [review,setReview]=useState(null),[busy,setBusy]=useState(false),[error,setError]=useState(''),[state,setState]=useState('Draft'),[notice,setNotice]=useState('');
+ async function run(fn){setBusy(true);setError('');try{await fn();}catch(e){setError(e.message);}finally{setState(session.current.state);setBusy(false);}}
+ async function prepare(){await run(async()=>setReview(await session.current.prepare()));}
+ const started=useRef(false);useEffect(()=>{if(!started.current){started.current=true;prepare();}},[]);
+ return <section className="nx-assignment-email" aria-label="Assignment email review"><h2>{preview?'Sample assignment email':'Review the assignment email'}</h2>{error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}{busy&&<p role="status">Preparing or checking this email…</p>}{review&&<><p><b>From:</b> {review.snapshot.account}<br/><b>To:</b> {review.snapshot.payload.to.join(', ')}<br/><b>Subject:</b> {review.snapshot.payload.subject}</p><pre>{review.snapshot.payload.body}</pre></>}
+ {state==='Sent'?<p role="status">{preview?'PREVIEW: email simulated. No message was sent.':'Gmail accepted this assignment email. Recipient delivery is not yet verified.'}</p>:['Sending','Uncertain'].includes(state)?<button className="fx-button nx-secondary" disabled={busy} onClick={()=>run(async()=>{const result=await session.current.check();if(['Draft','Review'].includes(result.state))setReview(null);setNotice(result.message||'Send status: '+result.state);})}>Check send status — no resend</button>:review?<button className="fx-button fx-button-primary" disabled={busy} onClick={()=>run(async()=>{const result=await session.current.send(review);setNotice(result.sample?'PREVIEW: no mailbox or recipient was contacted.':'The existing mail system recorded provider acceptance.');})}>{preview?'Simulate sending email':'Approve & send this assignment email'}</button>:null}
+ {!busy&&!['Sent','Sending','Uncertain'].includes(state)&&(!review||error)&&<button className="fx-button nx-secondary" onClick={prepare}>Prepare email review</button>}
+ <small>{preview?'Sample only. No real draft, email or notification is created.':'The exact message above is sent only when you approve it. Saved drafts and send records remain in your existing KARI email workspace.'}</small></section>;
+}

@@ -1,0 +1,34 @@
+@page cares-engagement {
+  size: letter; margin: .65in .72in;
+  @bottom-right { content: counter(page) " / " counter(pages); font: 9pt CARES Figtree V1, sans-serif; color: #435a68; }
+}
+@media print {
+  [data-client-only], .cares-document-v1 [data-client-only] { display: none !important; }
+  body:has(.cares-document-v1) { background: white !important; }
+  body:has(.cares-document-v1) *:not(.cares-document-v1):not(.cares-document-v1 *):not(:has(.cares-document-v1)) { display: none !important; }
+  body:has(.cares-document-v1) :has(.cares-document-v1) {
+    display: block !important; width: auto !important; max-width: none !important;
+    margin: 0 !important; padding: 0 !important; min-height: 0 !important; height: auto !important;
+    overflow: visible !important; position: static !important; background: white !important;
+  }
+  .cares-document-v1 { page: cares-engagement; max-width: none; margin: 0; padding: 0; border: 0; font-size: 10.8pt; line-height: 1.39; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .cares-document-v1 h1 { font-size: 28pt; }
+  .cares-document-v1 h2 { font-size: 13pt; }
+  .cares-doc-emblem { --emblem-width: 110px; }
+  .cares-document-v1.cares-client-experience { padding:0; max-width:none; }
+  .cares-client-experience .cares-doc-intro { padding:0; border:0; background:white; }
+  .cares-client-experience .cares-doc-masthead { padding-bottom:.65rem; margin-bottom:.65rem; border-bottom:2px solid var(--doc-soft); }
+  .cares-client-experience .cares-doc-emblem { --emblem-width: 110px; }
+  .cares-client-experience h1 { font-size:28pt; }
+  .cares-client-experience .cares-doc-section { margin-top:1.1rem; padding-top:.85rem; }
+  .cares-document-v1 :is(h1,h2,.cares-doc-masthead,.cares-doc-kicker) { break-after: avoid; }
+  .cares-document-v1 p { orphans: 3; widows: 3; }
+  .cares-doc-section { break-inside: avoid; }
+  .cares-document-v1 :is(.cares-doc-masthead,.cares-doc-terms div,.cares-doc-footer) { break-inside: avoid; }
+  .cares-doc-terms div { grid-template-columns: 1.48in minmax(0,1fr); }
+}
+@media print {
+  .cares-document-v1 .cares-doc-emblem { --emblem-width: 130px; }
+  .cares-doc-identity strong { font-size: 22pt; }
+  .cares-doc-identity address { font-size: 9pt; }
+}

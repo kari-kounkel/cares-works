@@ -1,0 +1,7 @@
+// The first NEXUS journey uses existing Discovery questions and stored answers only.
+// This is a bounded follow-up order, not an operational dependency engine.
+export const CORE_LABELS=['Existing process and software','Information needed and requested documents','Questions, observations and operational problems','Proposed improvements and expected benefit','Testing, feedback and decisions','Proposed implementation priority','Current development status'];
+export function journeyQuestions(section){const core=CORE_LABELS.flatMap(label=>section.questions.filter(q=>q.label===label));return core.length?core:section.questions.filter(q=>!q.id.startsWith('fleet-topic-status-'));}
+export function contributed(section,q,answers,files){return !!String(answers[q.id]||'').trim()||files.some(f=>f.module_id===section.id&&f.question_id===q.id);}
+export function nextJourneyTask(sections,current,answers,files,waiting=[]){const ordered=[...sections.filter(s=>s.id===current),...sections.filter(s=>s.id!==current)];for(const section of ordered){const q=journeyQuestions(section).find(q=>!contributed(section,q,answers,files));if(q&&!waiting.includes(q.id))return {moduleId:section.id,questionId:q.id};}return null;}
+export function existingAssignment(links,moduleId,questionId,recipient,now=Date.now()){const name=recipient.trim().toLowerCase();return links.find(l=>l.access_mode==='piece'&&!l.revoked_at&&Date.parse(l.expires_at)>now&&l.recipient?.trim().toLowerCase()===name&&l.section_ids?.includes(moduleId)&&(!l.question_ids?.length||l.question_ids.includes(questionId)));}

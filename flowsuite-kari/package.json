@@ -1,0 +1,25 @@
+{
+  "name": "flowsuite-kari",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5210",
+    "build": "vite build",
+    "test": "node --test test/*.test.mjs",
+    "collect": "node tools/collector.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.102.1",
+    "exceljs": "4.4.0",
+    "pdfjs-dist": "6.5.438",
+    "qrcode": "1.5.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "playwright": "1.62.1",
+    "vite": "5.4.21"
+  }
+}

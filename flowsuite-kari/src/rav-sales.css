@@ -1,0 +1,35 @@
+.rv-sales { display: grid; gap: 1rem; color: #13263e; }
+.rv-sales label { display: grid; gap: .35rem; min-width: 0; }
+.rv-sales :is(input, select, textarea) {
+  width: 100%; min-width: 0; padding: .55rem; border: 1px solid #a8bdd5;
+  border-radius: .45rem; background: #fff; color: #13263e;
+}
+.rv-sales button { min-height: 2.5rem; }
+.rv-sale-fields, .rv-sale-comparison {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); align-items: end; gap: .7rem;
+}
+.rv-sales fieldset { border: 1px solid #b4c9df; border-radius: .6rem; padding: .8rem; margin: 0 0 .9rem; min-width: 0; }
+.rv-sales legend { font-weight: 700; padding: 0 .4rem; }
+.rv-payment-line { margin-bottom: .8rem; }
+.rv-sales .rv-sale-check { display: flex; align-items: center; margin: .7rem 0; }
+.rv-sales .rv-sale-check input { width: auto; }
+.rv-sale-matches { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin-top: .4rem; }
+.rv-calendar > section + section { border-top: 1px solid #b4c9df; padding-top: .75rem; }
+.rv-sale-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .3rem; }
+.rv-sale-week article { display: grid; gap: .3rem; align-content: start; padding: .4rem; background: #edf4fc; border-radius: .4rem; }
+.rv-sale-week small { display: block; }
+.rv-sale-week .rv-sale-outside { background: #f3f5f7; }
+.rv-sale-week button { padding: .35rem; overflow-wrap: anywhere; text-align: left; }
+.rv-sale-week .rv-sale-pending { background: #fff5db; color: #553700; }
+.rv-sale-flag { color: #a1232d; font-size: .82rem; font-weight: 700; }
+.rv-sale-detail { margin: 0; overflow-wrap: anywhere; }
+.rv-sale-detail dt { font-weight: 700; }
+.rv-sale-detail dd { margin: 0 0 .5rem; }
+.rv-sale-comparison { align-items: start; }
+.rv-trades { display: grid; gap: .75rem; }
+@media (max-width: 850px) {
+  .rv-sale-week { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .rv-sale-week { grid-template-columns: 1fr; }
+}

@@ -9,7 +9,7 @@ function sourceLabel(task) {
   return date ? `${date[1]}/${date[2]}` : 'Source';
 }
 
-export default function ClientTaskChecklist({tasks, onChange}) {
+export default function ClientTaskChecklist({tasks, onChange, scheduleContext}) {
   const [expanded, setExpanded] = useState(null);
   const [filter, setFilter] = useState('Open');
   const [query, setQuery] = useState('');
@@ -50,13 +50,13 @@ export default function ClientTaskChecklist({tasks, onChange}) {
             <td><input aria-label={`Person: ${task.id}`} title={task.owner} value={task.owner || ''} placeholder="Unassigned" onChange={e => change(task.id, {owner:e.target.value})}/></td>
             <td><div className="task-due"><input type="date" aria-label={`Due: ${task.id}`} value={task.due || ''} title={task.timing || ''} onChange={e => change(task.id, {due:e.target.value, dueBasis:'owner-edited', timing:''})}/>{task.dueBasis === 'suggested-planning-target' && <span title={task.timing}>Target</span>}</div></td>
             <td><select aria-label={`Status: ${task.id}`} value={task.status || 'Not started'} onChange={e => statusChange(task,e.target.value)}>{statuses.map(status => <option key={status}>{status}</option>)}</select></td>
-            <td><button className="task-ref" aria-label={`Details and source: ${task.id}`} aria-expanded={expanded === task.id} aria-controls={`task-detail-${task.id}`} onClick={() => setExpanded(expanded === task.id ? null : task.id)}>{sourceLabel(task)} <span aria-hidden="true">{expanded === task.id ? '−' : '+'}</span></button></td>
+            <td><button className="task-ref" aria-label={`Details and source: ${task.id}`} aria-expanded={expanded === task.id} aria-controls={`task-detail-${task.id}`} onClick={() => setExpanded(expanded === task.id ? null : task.id)}>{sourceLabel(task)}{task.clientUpdates?.length>0?' •':''} <span aria-hidden="true">{expanded === task.id ? '−' : '+'}</span></button></td>
           </tr>
           {expanded === task.id && <tr className="task-detail-row" id={`task-detail-${task.id}`}><td colSpan={6}>
             <div className="task-detail-content">
-              <label>Full task<textarea aria-label={`Full task: ${task.id}`} value={task.text || ''} onChange={e => change(task.id,{text:e.target.value})}/></label>
+              {scheduleContext&&<a className="button-link" href={'/?work='+encodeURIComponent(scheduleContext+':'+task.id)+'&schedule=1#Calendar'}>Schedule work</a>}<label>Full task<textarea aria-label={`Full task: ${task.id}`} value={task.text || ''} onChange={e => change(task.id,{text:e.target.value})}/></label>
               <label>Evidence / source<textarea aria-label={`Evidence: ${task.id}`} value={task.evidence || ''} onChange={e => change(task.id,{evidence:e.target.value})}/></label>
-              <div>{task.timing && <p>{task.timing}</p>}<small>Reference: {task.sourceKey || task.id}</small>{(task.sourceReferences || []).filter(ref => safeUrl(ref.url)).map(ref => <a className="button-link" key={ref.url} href={safeUrl(ref.url)} target="_blank" rel="noreferrer">Open meeting source</a>)}{task.completedAt && <p><small>Completed {new Date(task.completedAt).toLocaleString()}</small></p>}</div>
+              <div>{task.clientUpdates?.length>0&&<section aria-label="Client answers and progress"><h4>Client answers & progress</h4>{task.clientUpdates.map(u=><article key={u.id}><strong>{u.name} · {new Date(u.at).toLocaleString()} · {u.status}</strong><p style={{whiteSpace:'pre-wrap'}}>{u.answer||'Progress updated'}</p></article>)}</section>}{task.timing && <p>{task.timing}</p>}<small>Reference: {task.sourceKey || task.id}</small>{(task.sourceReferences || []).filter(ref => safeUrl(ref.url)).map(ref => <a className="button-link" key={ref.url} href={safeUrl(ref.url)} target="_blank" rel="noreferrer">Open meeting source</a>)}{task.completedAt && <p><small>Completed {new Date(task.completedAt).toLocaleString()}</small></p>}</div>
             </div>
           </td></tr>}
         </React.Fragment>)}{!visible.length && <tr><td colSpan={6} className="task-empty">{tasks.length ? 'No tasks in this view.' : 'No tasks yet.'}</td></tr>}</tbody>

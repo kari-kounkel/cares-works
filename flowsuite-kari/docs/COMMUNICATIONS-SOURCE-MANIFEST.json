@@ -1,0 +1,763 @@
+{
+  "frontendBaseline": "dpl_Goy2EVZHSiRGA19Rwd7DJYHYTD6C",
+  "uploadOnlyPreview": "dpl_BSCHmDHDdRG728FZtKEWab8K75Dx",
+  "pendingMissionControl": "dpl_EPMPqpTN38TAdXAn7LP9VAivkbZk",
+  "privacyReplacements": [
+    "src/engagement-content.mjs",
+    "src/drapery-package.mjs",
+    "src/barometer-proposal.mjs",
+    "src/rav-engagement.mjs",
+    "src/sams-place-agreement.mjs",
+    "src/TodayWorkspace.jsx",
+    "src/clients-model.mjs",
+    "src/BambootyMeeting.jsx",
+    "src/sams-place.mjs",
+    "src/RavRoadmap.jsx",
+    "src/RavEngagement.jsx",
+    "src/SamsPlace.jsx"
+  ],
+  "backendSource": "Existing local communications handlers; not claimed byte-identical to deployed Edge functions",
+  "noDeployment": true,
+  "files": [
+    {
+      "file": ".gitignore",
+      "sha256": "3fe5ab2f7661fdac0f395cb997ce2b496ec01bb3ecad8c552aedfef6d3ab8a79"
+    },
+    {
+      "file": ".vercelignore",
+      "sha256": "db913971a34128c3f9eb13d5f48a0a8fc175489cc6e8fea340e38804a4da4a7c"
+    },
+    {
+      "file": "index.html",
+      "sha256": "633dc4c0037bd0a0ae5289112eceefa681b0d0d5e9ab3efa78b6aa00bf54eb31"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "195e8399be707a1944bcce692271a811d413a5698b19d1285d2e1964edfb98b5"
+    },
+    {
+      "file": "package.json",
+      "sha256": "210418f6addb8d3fb072bdce9d7ccb439137cbe65ab2ac01640f7f4e298ac618"
+    },
+    {
+      "file": "public/assets/ask-kari-logo-white.png",
+      "sha256": "8af9111a0c0dc05fb31df60d0daef82992b051f95d8d965badbf674675b96736"
+    },
+    {
+      "file": "public/assets/ask-kari-logo.png",
+      "sha256": "88f0e043bb435fb5753294a27f7c9226177056db46d9e33c2a05ecff4a10a993"
+    },
+    {
+      "file": "public/assets/cares-documents-v1/cares-neon-original.png",
+      "sha256": "c6f1fa36c6a7b17563100fb19dd62128c34ea7c866d56d7c147f1486e06fcf94"
+    },
+    {
+      "file": "public/assets/cares-documents-v1/figtree-bold.ttf",
+      "sha256": "b5d3fe714f8283b072579c9318c6cbe9e028ca51d6ba33eed0412a828ec331da"
+    },
+    {
+      "file": "public/assets/cares-documents-v1/figtree-regular.ttf",
+      "sha256": "81f3fc9d8d4e307e5ae0dd43a03d22eb90d50b6cc72241552c460a59b6731b31"
+    },
+    {
+      "file": "public/assets/dmmono-OFL.txt",
+      "sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066"
+    },
+    {
+      "file": "public/assets/dmserifdisplay-OFL.txt",
+      "sha256": "a3e5cdd67d4571dd0a24fcc968de0efde7ae97ef752daf0906e4767619dd7231"
+    },
+    {
+      "file": "public/assets/figtree-OFL.txt",
+      "sha256": "140d37233e7f3ce7313798befa9600893bcceaf41a55fa0fa5ad52f7f657a268"
+    },
+    {
+      "file": "public/assets/fleet-school-bus-hero.png",
+      "sha256": "9b20a7e491fcbe0ca8d309ced973509511eca7e691e337e04eba5e5063d56184"
+    },
+    {
+      "file": "public/assets/flowsuite-emblem.png",
+      "sha256": "66a1ee44c520e364a7d33b7cbd7cd3fcab84c231fcbff2405c73f6ec1b03e83c"
+    },
+    {
+      "file": "public/assets/flowsuite-fleet-emblem.svg",
+      "sha256": "83eb3887870c3e9232b937655096d9341d74a84ef7ba120850048cab784f4fa3"
+    },
+    {
+      "file": "public/assets/flowsuite-fleet-gradient-logo.png",
+      "sha256": "492f961c21709350a004b84ce226cf25d6eef97c5227bb29cfb81f4103790909"
+    },
+    {
+      "file": "public/assets/flowsuite-shell.css",
+      "sha256": "9229ac74098102b62993784242020db01141a0c83984a6965cb4f121e49aa095"
+    },
+    {
+      "file": "public/assets/flowsuite-tokens.css",
+      "sha256": "329aebf19c252967e89772e9b173fea7ef207005acd3a9bc3deff54ef9fbc7f6"
+    },
+    {
+      "file": "public/assets/font-0.ttf",
+      "sha256": "c97fcd822f825e9e731867b650a39ee678b609bead29385e320171b573ec0910"
+    },
+    {
+      "file": "public/assets/font-1.ttf",
+      "sha256": "dd60d0861a3efd540efc3f2f85e7a7fd69a7ece7eadf44aaffa5fc5c86adda0e"
+    },
+    {
+      "file": "public/assets/font-2.ttf",
+      "sha256": "c03775f8cc3db88cfea259b231abe13f94e6a3d3cb01c09477a2e42a1f5919e1"
+    },
+    {
+      "file": "public/assets/font-3.ttf",
+      "sha256": "81f3fc9d8d4e307e5ae0dd43a03d22eb90d50b6cc72241552c460a59b6731b31"
+    },
+    {
+      "file": "public/assets/font-4.ttf",
+      "sha256": "f8a90c01bc4c31aa84be5cbff3e80784bfc0da37e5aaa23eb9e05108b9ba0ece"
+    },
+    {
+      "file": "public/assets/font-5.ttf",
+      "sha256": "b5d3fe714f8283b072579c9318c6cbe9e028ca51d6ba33eed0412a828ec331da"
+    },
+    {
+      "file": "public/assets/font-6.ttf",
+      "sha256": "88aad0bfccf47bc631abd1351a0c815be98edf58c2c8706f72deb24a531639d6"
+    },
+    {
+      "file": "public/assets/fonts.css",
+      "sha256": "434cf4a69fc56b6c944b87c9c46beab003958074fd73c42ecc0721c841cb2627"
+    },
+    {
+      "file": "public/assets/kari-approved-emblem.png",
+      "sha256": "afd22674c275eab47356ad219578f927e59be8c0ff5a292c4f57f1e5d662e3cf"
+    },
+    {
+      "file": "public/assets/nexus-wordmark.css",
+      "sha256": "b60f712bda743fd3867039417938a285c31fe2333a46462ecd372300b6078924"
+    },
+    {
+      "file": "schema.sql",
+      "sha256": "199c96cc503220d1b151d5c53b38b7b0fbdf78f85f2b1f4b75f3ce28ea63651b"
+    },
+    {
+      "file": "sql/kari-mail-folders.sql",
+      "sha256": "c98253b15b945811bc9358b07608ac6fd3bbde05a68b8ab3f18206f71dfbf53d"
+    },
+    {
+      "file": "sql/kari-mail-unsubscribe.sql",
+      "sha256": "fc20056cb2dadc76d7b806abd33f8092da24f0bc508a81cbfb6ef3853bd4c035"
+    },
+    {
+      "file": "src/api.js",
+      "sha256": "8b2ca9774bbfebecaf6e1d58689e1c3fd530dc07f54df89ca6aba6650739b9c1"
+    },
+    {
+      "file": "src/app-launcher.mjs",
+      "sha256": "ef71ae7d58470a984de38a99638ca2ab7dae604f26cc3debd32c31a19913dd67"
+    },
+    {
+      "file": "src/apps-launcher.css",
+      "sha256": "c32ba96e4919bdcc5d11d3da2fb5c202833afe011e62e11e1e40cbc6e66823a7"
+    },
+    {
+      "file": "src/AppsLauncher.jsx",
+      "sha256": "7852be52b7efb7712ddb678e0b21ebe5aad678545245e672f32b016e6f23126a"
+    },
+    {
+      "file": "src/ask-kari-inbox.css",
+      "sha256": "4df03da98ea0d445ff0dddf7c92ba3f740890774ad0f7b5fc9411354d5e9db6b"
+    },
+    {
+      "file": "src/AskKariInbox.jsx",
+      "sha256": "1d8a75b29e28bc63d5b2efb944ae72159bdb005bd21014937265282fe864b658"
+    },
+    {
+      "file": "src/assignment-email.mjs",
+      "sha256": "efa83e3fedc50ffe65458577d12d47f1091efa434d319ded61c62031f9742c68"
+    },
+    {
+      "file": "src/AssignmentEmail.jsx",
+      "sha256": "ec2a9c67f5fd2ffa424ded6bc9f26db4b88ba77becbfec1a3552e52b42e04488"
+    },
+    {
+      "file": "src/bambooty-costing.mjs",
+      "sha256": "c1fe9037c9b97ed78ab0c55ba1a2e82a6c9f22ecea90b8bf084ce4e77392011d"
+    },
+    {
+      "file": "src/bambooty-meeting.css",
+      "sha256": "a35e842e29a38d7677630c306abdd9355088e09cb408c442a9327c0889216952"
+    },
+    {
+      "file": "src/BambootyDocumentUpload.jsx",
+      "sha256": "7e974be9ddf8de68280cac78751b396c797596bd5e54d880c4429094e35c794c"
+    },
+    {
+      "file": "src/BambootyMeeting.jsx",
+      "sha256": "6a4b9707e667b22947031129278d37cbf17dc54734b45f53c7b4362ce7b85723"
+    },
+    {
+      "file": "src/barometer-api.mjs",
+      "sha256": "967fd8c4322c5192816d213f651048931e7532a5aac34b521e5ac51ea78abef6"
+    },
+    {
+      "file": "src/barometer-collaboration.mjs",
+      "sha256": "8c97b9076d100728c01b42f98778d2b5c840ed62e11b7e62c846c8fd5c45c5ed"
+    },
+    {
+      "file": "src/barometer-dashboard.css",
+      "sha256": "b221ab134967fc8b6b2bd3c50a24624288b16524d1d25b83caf4d48a8789d144"
+    },
+    {
+      "file": "src/barometer-people.mjs",
+      "sha256": "1ec89541dbe21edaa45c77629a05a6d374016ac39fa543d360caeeac02af21cc"
+    },
+    {
+      "file": "src/barometer-profit-target.mjs",
+      "sha256": "63f3769c485a7ce0db34704ee2790e7385e89c518451b0a4f08bce5cd7d58afa"
+    },
+    {
+      "file": "src/barometer-proposal.mjs",
+      "sha256": "1d7bb9e7f611565ec95cc7981132c4ffa49f3e8a6336a166747b5764ca35c068"
+    },
+    {
+      "file": "src/barometer-qbo-reports.mjs",
+      "sha256": "0e27ca1b796a747e826e6095c0a762ba84340827f639ca86654b45cdbbcfe0d0"
+    },
+    {
+      "file": "src/barometer-report-import.mjs",
+      "sha256": "21449822057433b95ccc4105faa7f061a487aab0e3f3351e70cf78623dc0dc32"
+    },
+    {
+      "file": "src/barometer-report-reader.mjs",
+      "sha256": "c35ea11c18e702341f620fe20340ed27f7eae847640e140671c0b7afe780191e"
+    },
+    {
+      "file": "src/BarometerDashboard.jsx",
+      "sha256": "a77d38113997af4a897363c17a69358c7074495ea6a847837d173340977b10bf"
+    },
+    {
+      "file": "src/BarometerGuide.jsx",
+      "sha256": "b848834a80726829a6c279f60e441d6e3914f4c7d2d05cd717eabdb1b3caee8e"
+    },
+    {
+      "file": "src/BarometerHelp.jsx",
+      "sha256": "3e5da9bd9b9f5089c9570daa01fefb60cf94b1bcc5568e98cf9c234a8729ccc3"
+    },
+    {
+      "file": "src/BarometerInputs.jsx",
+      "sha256": "357427c66f738e1d1f2073195eaada9aa87af8b7f3cdc0b2079ce15ef18d09ba"
+    },
+    {
+      "file": "src/BarometerPeople.jsx",
+      "sha256": "109c003eee1180632068706d9f566f8fe7ec317a912c9a269d9eece4d3ac4d91"
+    },
+    {
+      "file": "src/BarometerPersonalAccess.jsx",
+      "sha256": "1f51ca00f7f2fa6db13674e1193aa278b49a4ecb0dacc32d0d1c779de12ec569"
+    },
+    {
+      "file": "src/BarometerReportImport.jsx",
+      "sha256": "2ac03d7a85bf6adf52ae726af101b89697b33b604c7fe9cfc199f2bc089be58c"
+    },
+    {
+      "file": "src/CaresInfinity.jsx",
+      "sha256": "a948e3adffda1505adc1845235b5831e61b0e2f7a660ff0cda8e82618b7144ab"
+    },
+    {
+      "file": "src/client-barometer.css",
+      "sha256": "15b6d616a3c64a0951e14a1007c560a64c1a7151f16562c58203e8f8143fd637"
+    },
+    {
+      "file": "src/client-barometer.mjs",
+      "sha256": "d5bb06fb8341ad6849cf43acf2be72d0d60e77a8660925d494071994062ba497"
+    },
+    {
+      "file": "src/client-progress-preview.css",
+      "sha256": "f3c368b4e883ddec5b10ba4cb5a08af9d894bd03ff5f9bd257bf44444c3c646c"
+    },
+    {
+      "file": "src/client-progress.mjs",
+      "sha256": "51fdf6a23461c610c484f1cbf514781c8dba78bc4b7edfc099906ded00dbf448"
+    },
+    {
+      "file": "src/client-task-checklist.css",
+      "sha256": "915871b28759e74dec2180e97c27d539e0b4d9cabd26c391621a66737bc155a0"
+    },
+    {
+      "file": "src/ClientBarometer.jsx",
+      "sha256": "006e3f5873c385b5872334660d504ae536902c2278f76c1e68da4aa4a3c98154"
+    },
+    {
+      "file": "src/ClientProgressPreview.jsx",
+      "sha256": "05c1288c6b5d23430bbbf069ee9278a92f4170c0523fb05c3e895f0d0e7fc6de"
+    },
+    {
+      "file": "src/clients-model.mjs",
+      "sha256": "94d6145587ae47cc5870bae3363f579dc50ab279999baf6eabe0ce5ddf217ece"
+    },
+    {
+      "file": "src/clients.css",
+      "sha256": "ae0a39d8702e55ba00b47e14420dd30d13a12aff34cd754df5ba2c83c4a10cfe"
+    },
+    {
+      "file": "src/Clients.jsx",
+      "sha256": "f2ff000315d4554f969c8bda16a81c57b3dea5a2c84d209912c8dac001e7ef1e"
+    },
+    {
+      "file": "src/ClientTaskChecklist.jsx",
+      "sha256": "33d2bc119cadf363fdf229f7adc6e302a8329f65389ff973124ae5aea315ca23"
+    },
+    {
+      "file": "src/ConnectQuickBooks.jsx",
+      "sha256": "8cf523eb1029fc3714655b7c488ce5317f0a0287d192aa089dc8d5f0bcec4ee8"
+    },
+    {
+      "file": "src/contact-review-api.mjs",
+      "sha256": "2b8fe9089ba661cd3875e50ef936d0a1ce444ecb2316d5afc2edffa2f50d1dc8"
+    },
+    {
+      "file": "src/contact-review.css",
+      "sha256": "55a59ae97c2fa0e6f5bde0bfe722ecd6debc4b73933322349f2215e99310b930"
+    },
+    {
+      "file": "src/ContactReview.jsx",
+      "sha256": "0c706e842d25d9afd64ca7fff45343257f13e5791462a85652974f311a696bb1"
+    },
+    {
+      "file": "src/contacts-api.mjs",
+      "sha256": "407b77dbadc2b733f6d8196e6c00f9b2a1f082101aa18961b8f20ba5d0d5ac93"
+    },
+    {
+      "file": "src/contacts-model.mjs",
+      "sha256": "8d529de9d78513f0f1b92c0b4ddaf75fe6e0ce4caad3d37810046827254d1f02"
+    },
+    {
+      "file": "src/contacts.css",
+      "sha256": "c7b21f6f46999cfd41a6217519c2b82de07f6fb7587e41e8a01f99bb1cacc6cb"
+    },
+    {
+      "file": "src/Contacts.jsx",
+      "sha256": "a4a0857a216aed8e3c8b3dea339b8a569e40bd38909c1cf4dd347d548b56be67"
+    },
+    {
+      "file": "src/core.mjs",
+      "sha256": "0716d198750c1993e9387f97066ef878766ba5fd36957b8d51630ea8d8f6580d"
+    },
+    {
+      "file": "src/discovery-templates.mjs",
+      "sha256": "f50698c75aaee34d09994b29dac784db4b2303efba2473ec5e9bd98da16135af"
+    },
+    {
+      "file": "src/Discovery.jsx",
+      "sha256": "f694d610253b852b1cff521c544e670f40ce7468817af46d0fb4dfce9a05d7a6"
+    },
+    {
+      "file": "src/drapery-demo.css",
+      "sha256": "c36185b31588b3a034730e8f2ad94f1172c50015e83bb53f94b87598bb7d52e7"
+    },
+    {
+      "file": "src/drapery-package.mjs",
+      "sha256": "21ab40d0dd62e5cbcd6000b9462924c0399972e624fda562f7770e0d939c2af8"
+    },
+    {
+      "file": "src/DraperyDemo.jsx",
+      "sha256": "75da16df2606f8bca297c2337214496a5721398df975e6b9fa23763d783abf78"
+    },
+    {
+      "file": "src/email.css",
+      "sha256": "ff1bd4553e9553dd4c6c5232307d4b146ebf04d16e1c4a12861486a3d4b582b6"
+    },
+    {
+      "file": "src/EmailWorkspace.jsx",
+      "sha256": "e3888130cae56d33f6a751135b8a3b158fac3fdc17310e068279ce74f60063b0"
+    },
+    {
+      "file": "src/engagement-content.mjs",
+      "sha256": "d13412d108d4cf81ba90202b07411288772866fe016f26bd1185001063b765cd"
+    },
+    {
+      "file": "src/engagement-documents-print-v1.css",
+      "sha256": "8d0224e96c120d99ba28eb36f10acc665897c709c7d5100c96a59d7f1627cfef"
+    },
+    {
+      "file": "src/engagement-documents-v1.css",
+      "sha256": "6ab9cba331a02b8dff42cd5ea6c06f3a2120b67802aa82e6a487ed3089346dc7"
+    },
+    {
+      "file": "src/engagement-options.mjs",
+      "sha256": "1e4fc701d1418fba940ae72051163f180f19549d00001bc380170d159c6e2312"
+    },
+    {
+      "file": "src/EngagementDocuments.jsx",
+      "sha256": "38c39bc974f48c04c471caf6a2cbdb39a4e1501972441bd082fb06b88a2e2bf6"
+    },
+    {
+      "file": "src/fleet-rollout.mjs",
+      "sha256": "d6774bca29da460615903402eb1f4c8db12a4f0dc9d5cb2221d60f8ac6c60c56"
+    },
+    {
+      "file": "src/fleet.css",
+      "sha256": "a29797debfca4faf4ad8379d44c92e7531a84d8c594b3565f1f34f5b83d1a688"
+    },
+    {
+      "file": "src/FleetCatalog.jsx",
+      "sha256": "41d39910f7c507819ab4698eab1bb7136c399a5987ef91a849a0a3bb725eb177"
+    },
+    {
+      "file": "src/FleetCollaboration.jsx",
+      "sha256": "35b872a231ebce0dcf40878e69a98f04f2c91caeddb8956cf03bc6ec6de6ba8e"
+    },
+    {
+      "file": "src/FleetExperience.css",
+      "sha256": "1fcf4ef9d499f846f4bbd09036706e3f2428a315c4d228a0bfdae9746a5c8222"
+    },
+    {
+      "file": "src/FleetExperience.jsx",
+      "sha256": "19ef77c7ef184a75d236b86b2dacbaf52decacfd2fefacb3b6805ccd07be298a"
+    },
+    {
+      "file": "src/mail-api.mjs",
+      "sha256": "e23fd71952f6c31b90bddd89af0983971e533e06cf5271bbfc4cd22e087c977b"
+    },
+    {
+      "file": "src/mail-core.mjs",
+      "sha256": "4b450ba747ad2694a44adb67de803fbcb6c845277ae46d9379cd26ba38cf4a81"
+    },
+    {
+      "file": "src/MailFolders.jsx",
+      "sha256": "32945713f42877592acdd4ac6b21a308264c542805acd00bc858d9181a23418d"
+    },
+    {
+      "file": "src/MailUnsubscribe.jsx",
+      "sha256": "1acdcce596d42203ed5139da9d0742e011a43f5f7234465754be3b789bd80dcb"
+    },
+    {
+      "file": "src/main.jsx",
+      "sha256": "a1df8197451d9a3c3e28336f7860c8c061eb54aa7d6c11635a15921092921c25"
+    },
+    {
+      "file": "src/meeting-preparation.css",
+      "sha256": "e1ca8e9c82dfe53c5558cc4a5ee541977bbc12233d570ac9e52cd97a20cfb3f5"
+    },
+    {
+      "file": "src/meeting-preparation.mjs",
+      "sha256": "4a4aaa3460a54e6de4d01adbb2566569ce6de10c8e3a19db74aef522fc728c3f"
+    },
+    {
+      "file": "src/MeetingPreparation.jsx",
+      "sha256": "83a249effb374d136ae22cd87708f924c3b2cf82d07d5baa8aa23ffcf11d138d"
+    },
+    {
+      "file": "src/mission-perspectives.css",
+      "sha256": "be188a76bd9da24b5c848cc7fdfcf8e3f5afd127fd9ec802c088e87741cd3673"
+    },
+    {
+      "file": "src/mission-perspectives.mjs",
+      "sha256": "dcfbed5c875c820279c878849f28fd298d3787740b79156592d3663ccdaf8468"
+    },
+    {
+      "file": "src/MissionPerspectives.jsx",
+      "sha256": "cbe26f2628c4d74be98dbdf7567a6a837476b247f9c8623002159367d513bb73"
+    },
+    {
+      "file": "src/nexus-journey.mjs",
+      "sha256": "10c8e7ed8c1c103227cf65b0ea6b45c1ca0435a60b17d6660b18c4581618fa6e"
+    },
+    {
+      "file": "src/nexus-preview.mjs",
+      "sha256": "cbb7efe3ebd75d864d8a89dc30d1d39f675ce9524d1b09ef2750d67fb3fdd015"
+    },
+    {
+      "file": "src/nexus-refinement.css",
+      "sha256": "d8a5d16a2e153978c0a9ea8a6fd269d63ff0d8655d7a8e18823bbc0b306d4ca5"
+    },
+    {
+      "file": "src/nexus-visions.mjs",
+      "sha256": "5d913ab19ca19a885745370b9835bcc54b6111f8d9f8f5c3d6610f2c01b30332"
+    },
+    {
+      "file": "src/NexusJourney.jsx",
+      "sha256": "3ac2b0522425c80c2a3ba3cd19004149fd8e82ab784022d93042998b98441348"
+    },
+    {
+      "file": "src/NexusPreview.jsx",
+      "sha256": "8590b7ec1bc0c805de78211fd54f8501576bcaf4cdc47660425ac3be1bfd7443"
+    },
+    {
+      "file": "src/NexusSupport.jsx",
+      "sha256": "da68e39c25ebd7882baf75c53a3f731d68709fd84ff7d85bc44f9b60bbf93e43"
+    },
+    {
+      "file": "src/NexusVision.jsx",
+      "sha256": "54e65cffa9330981c761b76e4cdbe6d0f4d397184c2bf1c62ea9ae598bea7209"
+    },
+    {
+      "file": "src/operational-calendar.css",
+      "sha256": "1f0ea1b64b3ba5026c90c566297ab0e946c707e4141ad2593821632c16e75ecf"
+    },
+    {
+      "file": "src/operational-calendar.mjs",
+      "sha256": "6cc6e26d64cc00be179a6acacaed835e47bc06f9a6e041c77b3811637183e8bb"
+    },
+    {
+      "file": "src/OperationalCalendar.jsx",
+      "sha256": "7b97d9bc19edbb019bed91e6d3c0af817d434e54ca406b4188f7b870746d9700"
+    },
+    {
+      "file": "src/outcome-planner.css",
+      "sha256": "f9224e9e20e89f1991d4622ce61958d5250e5676d30fdb440c176a17dcb20b06"
+    },
+    {
+      "file": "src/outcome-planning.mjs",
+      "sha256": "ba0b157791d4ee2e1b73995f6e485aa5a8cd2c04a10d6f58241a79e12a34a3a1"
+    },
+    {
+      "file": "src/OutcomePlanner.jsx",
+      "sha256": "24f3ef5ed99beb7608315dc326f94afc9ce2df076daf9d9f03447727395c9b86"
+    },
+    {
+      "file": "src/quickbooks-state.mjs",
+      "sha256": "15f6fee917ff095be494892ed93ceecd8d76d1af9f7489542c5a3042ee432e9a"
+    },
+    {
+      "file": "src/QuickBooksNotifications.jsx",
+      "sha256": "b6dd6f5e12bd3450e644c8d409a8ca2f147e79a866abe49225c7e8bedffe0ce2"
+    },
+    {
+      "file": "src/rav-collection.css",
+      "sha256": "2ff64cf3c62cb162be2b406563a42f6cd78d90935f630fdf16734568e4af8142"
+    },
+    {
+      "file": "src/rav-collection.mjs",
+      "sha256": "59a9c3a3806347964585fe43f2a35d34b7b8477d6dff42700b8ecc7a276491b8"
+    },
+    {
+      "file": "src/rav-engagement.css",
+      "sha256": "f1a5739ef72d174f4f2cfd146f6cf5aa9e739fbdac1c62bbf1c00e4717f40e43"
+    },
+    {
+      "file": "src/rav-engagement.mjs",
+      "sha256": "9d9e448874c98fb02c28aa8ec133bcb07e7ff1080a309c64bb1d0cbad6d255c0"
+    },
+    {
+      "file": "src/rav-invoice-review.css",
+      "sha256": "7fccc1e494d5b573223174461edcac02fc7f750d560c1b63a631ad998cea7625"
+    },
+    {
+      "file": "src/rav-invoice-review.mjs",
+      "sha256": "ae393a830d9660077028cddb84599a805989bba642191e26ac05f3dc5e03429e"
+    },
+    {
+      "file": "src/rav-model.mjs",
+      "sha256": "ce330f483e5e804e65c862d081ac4d121b655b19570622d689d483e56b96dc21"
+    },
+    {
+      "file": "src/rav-portal.css",
+      "sha256": "e4ba9e7161ae00aa8b31a3bdadc5f8b5db6302ff749e87ea419a221809e27e28"
+    },
+    {
+      "file": "src/rav-review-guide.css",
+      "sha256": "b8e326ab467c78b983c4456733915f53444b55a7e673f453cbaeb7add18479ee"
+    },
+    {
+      "file": "src/rav-sales.css",
+      "sha256": "cb74a2620fed068f8f8413a87e18799c1a15af9e02c4f5a46854cf84fce38454"
+    },
+    {
+      "file": "src/RavCollection.jsx",
+      "sha256": "b3f68da0a074a085afd12e2efd0504cb7d92e0614a60179ccc23b760e69a04cf"
+    },
+    {
+      "file": "src/RavEngagement.jsx",
+      "sha256": "3bc0477cb4ef7daf976bf058e02ccced52a95736713174771767aef1a5b5bca2"
+    },
+    {
+      "file": "src/RavInvoiceIntake.jsx",
+      "sha256": "f3b2f0454a7cb1042c5c9fdc5468f79399051f4f9e544e5ebef3ffe106d95497"
+    },
+    {
+      "file": "src/RavInvoiceReview.jsx",
+      "sha256": "5876e69daa942b0eddb816ebeeae1095d0eac664930a33c718a9af2c5d52c46c"
+    },
+    {
+      "file": "src/RavPortal.jsx",
+      "sha256": "ac20fb4b891f731ae0f8f70f859471a0e5a0ecebd43b9364db825003e70544c0"
+    },
+    {
+      "file": "src/RavReviewGuide.jsx",
+      "sha256": "5e4b82ecd64b3e46221df55d18fed0022a7b5399790234ae018142c07589d0c6"
+    },
+    {
+      "file": "src/RavRoadmap.jsx",
+      "sha256": "578beac2b89ad40493599410f55f7d8b5b292f292f004abedd5c34addcd0d11e"
+    },
+    {
+      "file": "src/RavSales.jsx",
+      "sha256": "b0c6eb0a7d51137b2dcf06ed07c5b2c5900e0583481bcaf0fb9a1d50ac9b0ba1"
+    },
+    {
+      "file": "src/sams-place-agreement.mjs",
+      "sha256": "e8b05a9896463b0d408801ee375dbf533c09fcbed5188c79f591f022d32f3246"
+    },
+    {
+      "file": "src/sams-place.css",
+      "sha256": "5e948a3be9bf73474ab6650e67b95279f83b160969513848e4211eaf4e5fae29"
+    },
+    {
+      "file": "src/sams-place.mjs",
+      "sha256": "c3d18946c220836630c4bcc5a41fe2838cf7363e7e71a0c422aca6384063ba28"
+    },
+    {
+      "file": "src/sams-quickbooks.mjs",
+      "sha256": "0ef2b26ae9ff7022065cd8ad905df2b1656a8c8fc0f481fa6a07e2ca559a5287"
+    },
+    {
+      "file": "src/SamsPlace.jsx",
+      "sha256": "a3603f98bedb6cff36bc50ae9148b00652925eebdf52048f5c85aa6debe8d3ff"
+    },
+    {
+      "file": "src/SharedBarometerWorkspace.jsx",
+      "sha256": "d98520dd69b0b0186c6413f7658f17eca026c836658e63d84f5572b260d82335"
+    },
+    {
+      "file": "src/SignatureFooter.jsx",
+      "sha256": "d1c3f94ac4feda4de681f8b1e9be49f4f5d6b21eccaf96ef87cd52577f05b695"
+    },
+    {
+      "file": "src/strategic-barometer.css",
+      "sha256": "38849d2e8e620107efe3897dce8e28edcd9ce4f6431bab526008d0896aa90348"
+    },
+    {
+      "file": "src/strategic-barometer.mjs",
+      "sha256": "ad7c9cbf7e162f8c0f6f7e4719b73511d931ba80c6d7fa749cf8c0a1531b292e"
+    },
+    {
+      "file": "src/strategic-demo-data.mjs",
+      "sha256": "d4c691a920f2687b8cc8a90d822893cea420436b8619e79305c1f14b51474689"
+    },
+    {
+      "file": "src/strategic-financials.mjs",
+      "sha256": "e9745e97ad2254964bda6456f3862447dd85a2b923bd245f0c3f54ee6795835d"
+    },
+    {
+      "file": "src/StrategicBarometer.jsx",
+      "sha256": "6905784082e41e004e08b91cb26fc88c6816ec0c37d0215085b11129f2511f2a"
+    },
+    {
+      "file": "src/StrategicBarometerWorkspace.jsx",
+      "sha256": "f774dde7cdb55bdaf4c84aa16b202dd120a18b6f719a5114b7186738b1e5ccea"
+    },
+    {
+      "file": "src/style.css",
+      "sha256": "1e1c1e996cfadd54ce65639f4b84b5045516a605734d0c3c50cf1f7e37cf73c9"
+    },
+    {
+      "file": "src/sync-health.mjs",
+      "sha256": "61cbcb4c24bfe050d480753deec72603a3a9f1bc9a0766c2ffd3cd309048d9f0"
+    },
+    {
+      "file": "src/today-workspace.css",
+      "sha256": "b528fe4fae5b8954169cc83b33941684b0c99183922afd6e4b3a4b618e73250e"
+    },
+    {
+      "file": "src/TodayWorkspace.jsx",
+      "sha256": "6af988b1f84b78f9a962ac9ae9a95276de450560bf08dd3d788a487772f637e6"
+    },
+    {
+      "file": "src/useBarometerFinance.jsx",
+      "sha256": "5a67f432493e4acb9ee7063daac5a3ca6126f4b79808f9f9d7fdada87334cc3f"
+    },
+    {
+      "file": "src/usePrivateOutcomes.jsx",
+      "sha256": "2c4bc6b171cb5a4570b5c2f1cb32267855824e31383cc16c88e5e98f9715fa42"
+    },
+    {
+      "file": "supabase/functions/kari-ask-inbox/index.ts",
+      "sha256": "76b0d97db3b6cc6dd5aef53993b5732699bbb21ef082e80251e1e2fa52203e64"
+    },
+    {
+      "file": "supabase/functions/kari-calendar/index.ts",
+      "sha256": "5251dedb8819059a4226de6bfa3ee6497eb2119dc693386d87d8ea90eab8ac67"
+    },
+    {
+      "file": "supabase/functions/kari-mail/index.ts",
+      "sha256": "585fa0b4f747112c73dd05f909493ab066398db39aaf428338e6e2d9b518fc5c"
+    },
+    {
+      "file": "supabase/functions/kari-mail/microsoft.ts",
+      "sha256": "577467f8bc15f28afc9a2468c666eb9a6bb594568f43340a20b270dff78de154"
+    },
+    {
+      "file": "supabase/functions/kari-mail/organization.ts",
+      "sha256": "0386252ce3932fc50cffd11ad0c4794b49d4f86620a8f7d6393e6af259bb98eb"
+    },
+    {
+      "file": "supabase/functions/kari-mail/unsubscribe.ts",
+      "sha256": "fc05a1621e8b0ab8a7dbd24ffbc3f5f5f7a4f076915d9f75ed4f1ebbfb76ac49"
+    },
+    {
+      "file": "test/assignment-email.test.mjs",
+      "sha256": "844bb84d708fba72f73869d18da2974f8037675f04b952d77e320172b56161c6"
+    },
+    {
+      "file": "test/client-barometer.test.mjs",
+      "sha256": "d14a33c3b3e18e5f70dd5c582e610a87c063443674565c5fbb5fcff4450f6290"
+    },
+    {
+      "file": "test/contacts-model.test.mjs",
+      "sha256": "a0f39e8b169925401939c02489b47e2f752f8fefddbb2909a4a62e35962399ef"
+    },
+    {
+      "file": "test/mail-core.test.mjs",
+      "sha256": "4d08763bbe605e8976237c54adc55c2b7a61487db13396bda3b226b225095d2e"
+    },
+    {
+      "file": "test/mission-perspectives.test.mjs",
+      "sha256": "86f908fe037fd7227b2ebb695e533673c1540761c598dea373bee4ce3a220e79"
+    },
+    {
+      "file": "test/operational-calendar.test.mjs",
+      "sha256": "a63256c4295a5a0e987ab3751f4845a270d6858367eec073e032d1df765189d2"
+    },
+    {
+      "file": "test/quickbooks-state.test.mjs",
+      "sha256": "c49a337c5a1d52f6c0d0e1b9533733448ff8dc495af71151ea00cbabd2189944"
+    },
+    {
+      "file": "vercel.json",
+      "sha256": "b1154818ee0814afed71eb5d499fa42a091831e02bbe1d8376111e30add7f155"
+    },
+    {
+      "file": "vite.config.js",
+      "sha256": "544b1c9a577eba32e4d5bab7d6dd6754094f5deb40622d8bd79b9abadb73dc14"
+    }
+  ],
+  "securityReview": {
+    "textFilesScanned": 177,
+    "credentialPatternFindings": 0,
+    "clientPersonalContactFindings": 0,
+    "bankTaxDataFindings": 0,
+    "excluded": [
+      "All .env files including examples",
+      "Credentials and CLI state",
+      "private/",
+      "Uploads and source documents",
+      "Build output and dependency directories",
+      "Client-specific contracts, proposal copy, payment evidence and personal call context"
+    ],
+    "remaining": [
+      "Public CARES account addresses and public brand assets",
+      "Non-secret project/record identifiers used by existing authorization and routing",
+      "Explicitly fictional example data"
+    ]
+  },
+  "validation": {
+    "unitTests": 42,
+    "passed": 42,
+    "failed": 0,
+    "skipped": 0,
+    "freshViteBuild": "passed with noncredential compile-only placeholder; no backend requests",
+    "privateFixtureTests": "excluded; pure Mission Control tests retained",
+    "deployment": "none"
+  }
+}

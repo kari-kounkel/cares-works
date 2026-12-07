@@ -1,0 +1,6 @@
+export const views=['Command Center','Inventory','Stock & Vehicles','Titles & Payoffs','Sales & Payments','Transactions & Card Activity','Vehicle Costs','Reports','Data Imports','Project Roadmap','Sales Calendar'];
+export const money=n=>typeof n==='number'&&Number.isFinite(n)?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n):'Not supplied';
+export const display=v=>v===null||v===undefined?'':typeof v==='object'?JSON.stringify(v):String(v);
+export function findVehicles(data,query){const q=query.trim().toUpperCase();return data.vehicles.filter(v=>[v.stock,v.vin,v.suffix,v.year,v.make,v.model].filter(Boolean).join(' ').toUpperCase().includes(q));}
+export function csvExport(sheet,rows){const safe=v=>{let s=display(v);if(typeof v==='string'&&/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};return '\ufeff'+[sheet.headers,...rows.map(r=>sheet.headers.map((_,i)=>r.values[i]??''))].map(r=>r.map(safe).join(',')).join('\r\n');}
+export function inventorySummary(data){const rows=data.sheets.find(s=>s.id==='inventory').rows;return {records:rows.length,total:rows.reduce((n,r)=>n+Number(r.values[8]),0),negative:rows.filter(r=>Number(r.values[8])<0).length,zero:rows.filter(r=>Number(r.values[8])===0).length};}

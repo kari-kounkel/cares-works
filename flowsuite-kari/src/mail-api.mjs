@@ -1,0 +1,2 @@
+import {sb} from './api';
+export async function mailRequest(action,data={}){const {data:{session}}=await sb.auth.getSession();if(!session)throw Error('Sign in to your private KARI workspace.');const r=await fetch(import.meta.env.VITE_SUPABASE_URL+'/functions/v1/kari-mail',{method:'POST',headers:{Authorization:'Bearer '+session.access_token,'Content-Type':'application/json'},body:JSON.stringify({action,...data})});const result=await r.json();if(!r.ok)throw Error(result.error||'Email request failed.');return result.data;}

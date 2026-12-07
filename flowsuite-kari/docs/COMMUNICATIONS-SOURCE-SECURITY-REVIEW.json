@@ -1,0 +1,15 @@
+{
+  "result": "passed",
+  "changedFilesScanned": 175,
+  "prohibitedPathFindings": 0,
+  "credentialPatternFindings": 0,
+  "knownClientPrivateDataFindings": 0,
+  "review": "Automated pattern checks plus manual review/removal of embedded client agreement/payment/personal context; not a repository-history purge",
+  "validation": {
+    "unitTestsPassed": 42,
+    "unitTestsFailed": 0,
+    "freshBuild": true
+  },
+  "deployment": "none",
+  "activeCheckout": "unchanged"
+}

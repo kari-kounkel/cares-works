@@ -12,7 +12,7 @@ export default function ClientProgressPreview({workspace,onChange}){
   return <section className="client-progress-preview" aria-label="Client progress preview">
     <button aria-expanded={open} onClick={()=>setOpen(!open)}>{open?'Close Andrea preview':'Preview Andrea’s workspace'}</button>
     {open&&<>
-      <p className="progress-private" role="status">Private preview for Kari · Not shared with Andrea</p>
+      <p className="progress-private" role="status">{workspace.clientBarometer?.accessEnabled?"Client access enabled · selected shared information only":"Private preview for Kari · Not shared with Andrea"}</p><a className="button-link" href="/?barometerClient=bambooty&ownerPreview=1">Open Bambooty Barometer</a>
       <article className="progress-client-page" aria-label="Andrea preview content">
         <small>BAMBOOTY · OUR WORK TOGETHER</small>
         <h2>{progress.title}</h2><p>{progress.introduction}</p>
